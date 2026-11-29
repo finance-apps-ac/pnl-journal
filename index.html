@@ -42,7 +42,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
 <!-- Cross-device sync: login + cloud storage. Must load before the app script. -->
 <script>window.SYNC_CONFIG = { app: "pnl", name: "P&L", keys: ["ledger.trades.v1", "ledger.holdings.v1", "ledger.contrib.v1", "ledger.withdraw.v1", "ledger.years.v1", "ledger.cash.v1", "ledger.lots.v1", "ledger.imported.v1", "ledger.feedback.v1"] };</script>
 <script>window.DEMO_SEED = {"ledger.trades.v1": [{"id": "m1", "openDate": "2025-01-08", "closeDate": "2025-01-08", "symbol": "NVDA", "direction": "long", "qty": 20, "entry": "", "exit": "", "fees": 0, "manualPnl": 420, "saleValue": 10240, "notes": "Momentum breakout"}, {"id": "m2", "openDate": "2025-01-22", "closeDate": "2025-01-22", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "", "exit": "", "fees": 0, "manualPnl": -315, "saleValue": 9800, "notes": "Stopped out"}, {"id": "m3", "openDate": "2025-02-05", "closeDate": "2025-02-05", "symbol": "AMD", "direction": "long", "qty": 40, "entry": "", "exit": "", "fees": 0, "manualPnl": 260, "saleValue": 7120, "notes": "Gap fill"}, {"id": "m4", "openDate": "2025-02-19", "closeDate": "2025-02-19", "symbol": "TSLA", "direction": "long", "qty": 10, "entry": "", "exit": "", "fees": 0, "manualPnl": -280, "saleValue": 2050, "notes": "Stopped out"}, {"id": "m5", "openDate": "2025-03-06", "closeDate": "2025-03-06", "symbol": "META", "direction": "long", "qty": 12, "entry": "", "exit": "", "fees": 0, "manualPnl": 540, "saleValue": 6140, "notes": "Earnings run"}, {"id": "m6", "openDate": "2025-03-20", "closeDate": "2025-03-20", "symbol": "MSFT", "direction": "long", "qty": 25, "entry": "", "exit": "", "fees": 0, "manualPnl": 90, "saleValue": 10050, "notes": "Quick scalp"}, {"id": "m7", "openDate": "2025-04-09", "closeDate": "2025-04-09", "symbol": "AMZN", "direction": "long", "qty": 30, "entry": "", "exit": "", "fees": 0, "manualPnl": -505, "saleValue": 5670, "notes": "Stopped out"}, {"id": "m8", "openDate": "2025-04-23", "closeDate": "2025-04-23", "symbol": "GOOGL", "direction": "long", "qty": 22, "entry": "", "exit": "", "fees": 0, "manualPnl": 210, "saleValue": 3870, "notes": "Range play"}, {"id": "m9", "openDate": "2025-05-07", "closeDate": "2025-05-07", "symbol": "PLTR", "direction": "long", "qty": 300, "entry": "", "exit": "", "fees": 0, "manualPnl": -940, "saleValue": 7350, "notes": "Stopped out"}, {"id": "m10", "openDate": "2025-05-21", "closeDate": "2025-05-21", "symbol": "COIN", "direction": "long", "qty": 40, "entry": "", "exit": "", "fees": 0, "manualPnl": 1240, "saleValue": 9860, "notes": "News pop, scaled out"}, {"id": "m11", "openDate": "2025-06-04", "closeDate": "2025-06-04", "symbol": "SHOP", "direction": "long", "qty": 25, "entry": "", "exit": "", "fees": 0, "manualPnl": 310, "saleValue": 2680, "notes": "Bounce off support"}, {"id": "m12", "openDate": "2025-06-18", "closeDate": "2025-06-18", "symbol": "NFLX", "direction": "long", "qty": 10, "entry": "", "exit": "", "fees": 0, "manualPnl": -205, "saleValue": 6100, "notes": "Stopped out"}, {"id": "m13", "openDate": "2025-07-09", "closeDate": "2025-07-09", "symbol": "NVDA", "direction": "long", "qty": 25, "entry": "", "exit": "", "fees": 0, "manualPnl": 1450, "saleValue": 13100, "notes": "Earnings run-up, sold strength"}, {"id": "m14", "openDate": "2025-07-23", "closeDate": "2025-07-23", "symbol": "AMD", "direction": "long", "qty": 30, "entry": "", "exit": "", "fees": 0, "manualPnl": -415, "saleValue": 5340, "notes": "Stopped out"}, {"id": "m15", "openDate": "2025-08-06", "closeDate": "2025-08-06", "symbol": "AAPL", "direction": "long", "qty": 15, "entry": "", "exit": "", "fees": 0, "manualPnl": 130, "saleValue": 2940, "notes": "Quick scalp"}, {"id": "m16", "openDate": "2025-08-20", "closeDate": "2025-08-20", "symbol": "MSFT", "direction": "long", "qty": 15, "entry": "", "exit": "", "fees": 0, "manualPnl": 320, "saleValue": 6300, "notes": "Trend continuation"}, {"id": "m17", "openDate": "2025-09-10", "closeDate": "2025-09-10", "symbol": "TSLA", "direction": "long", "qty": 12, "entry": "", "exit": "", "fees": 0, "manualPnl": -765, "saleValue": 2760, "notes": "Stopped out"}, {"id": "m18", "openDate": "2025-09-24", "closeDate": "2025-09-24", "symbol": "META", "direction": "long", "qty": 8, "entry": "", "exit": "", "fees": 0, "manualPnl": 180, "saleValue": 4100, "notes": "Fade the gap"}, {"id": "m19", "openDate": "2025-10-08", "closeDate": "2025-10-08", "symbol": "AMZN", "direction": "long", "qty": 30, "entry": "", "exit": "", "fees": 0, "manualPnl": -605, "saleValue": 5820, "notes": "Stopped out"}, {"id": "m20", "openDate": "2025-10-22", "closeDate": "2025-10-22", "symbol": "NVDA", "direction": "long", "qty": 12, "entry": "", "exit": "", "fees": 0, "manualPnl": 760, "saleValue": 6300, "notes": "Held the trend"}, {"id": "h0", "openDate": "2025-10-31", "closeDate": "2025-11-03", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "221.00", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h1", "openDate": "2025-11-04", "closeDate": "2025-11-04", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "593.50", "fees": 0, "notes": "Failed breakout"}, {"id": "h2", "openDate": "2025-11-04", "closeDate": "2025-11-05", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "182.90", "fees": 0, "notes": "Breakout retest"}, {"id": "h3", "openDate": "2025-11-03", "closeDate": "2025-11-05", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "223.80", "fees": 0, "notes": "Stopped out"}, {"id": "h4", "openDate": "2025-11-04", "closeDate": "2025-11-06", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "505.80", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h5", "openDate": "2025-11-04", "closeDate": "2025-11-07", "symbol": "COIN", "direction": "long", "qty": 50, "entry": "318.70", "exit": "311.60", "fees": 0, "notes": "Failed breakout"}, {"id": "h6", "openDate": "2025-11-08", "closeDate": "2025-11-10", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "194.00", "fees": 0, "notes": "Breakout retest"}, {"id": "h7", "openDate": "2025-11-08", "closeDate": "2025-11-11", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "270.30", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h8", "openDate": "2025-11-12", "closeDate": "2025-11-12", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "407.20", "fees": 0, "notes": "Stopped out"}, {"id": "h9", "openDate": "2025-11-11", "closeDate": "2025-11-12", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "169.90", "fees": 0, "notes": "Failed breakout"}, {"id": "h10", "openDate": "2025-11-12", "closeDate": "2025-11-13", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "222.40", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h11", "openDate": "2025-11-12", "closeDate": "2025-11-14", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "602.50", "fees": 0, "notes": "Opening range break"}, {"id": "h12", "openDate": "2025-11-16", "closeDate": "2025-11-17", "symbol": "COIN", "direction": "long", "qty": 50, "entry": "318.70", "exit": "310.90", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h13", "openDate": "2025-11-16", "closeDate": "2025-11-18", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "236.00", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h14", "openDate": "2025-11-15", "closeDate": "2025-11-18", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "270.80", "fees": 0, "notes": "Opening range break"}, {"id": "h15", "openDate": "2025-11-16", "closeDate": "2025-11-19", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "664.10", "fees": 0, "notes": "Failed breakout"}, {"id": "h16", "openDate": "2025-11-20", "closeDate": "2025-11-20", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "186.70", "fees": 0, "notes": "Breakout retest"}, {"id": "h17", "openDate": "2025-11-20", "closeDate": "2025-11-21", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "282.20", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h18", "openDate": "2025-11-24", "closeDate": "2025-11-24", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "592.00", "fees": 0, "notes": "Stopped out"}, {"id": "h19", "openDate": "2025-11-24", "closeDate": "2025-11-25", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "179.10", "fees": 0, "notes": "Breakout retest"}, {"id": "h20", "openDate": "2025-11-24", "closeDate": "2025-11-26", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "504.90", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h21", "openDate": "2025-11-30", "closeDate": "2025-12-01", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "273.70", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h22", "openDate": "2025-11-30", "closeDate": "2025-12-02", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "407.50", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h23", "openDate": "2025-11-30", "closeDate": "2025-12-03", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "224.40", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h24", "openDate": "2025-12-03", "closeDate": "2025-12-03", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "504.80", "fees": 0, "notes": "Opening range break"}, {"id": "h25", "openDate": "2025-12-04", "closeDate": "2025-12-04", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "595.10", "fees": 0, "notes": "Failed breakout"}, {"id": "h26", "openDate": "2025-12-04", "closeDate": "2025-12-05", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "186.90", "fees": 0, "notes": "Breakout retest"}, {"id": "h27", "openDate": "2025-12-08", "closeDate": "2025-12-08", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "218.10", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h28", "openDate": "2025-12-08", "closeDate": "2025-12-09", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "674.40", "fees": 0, "notes": "Opening range break"}, {"id": "h29", "openDate": "2025-12-08", "closeDate": "2025-12-10", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "184.70", "fees": 0, "notes": "Breakout retest"}, {"id": "h30", "openDate": "2025-12-07", "closeDate": "2025-12-10", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "212.80", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h31", "openDate": "2025-12-08", "closeDate": "2025-12-11", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "272.10", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h32", "openDate": "2025-12-12", "closeDate": "2025-12-12", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "423.80", "fees": 0, "notes": "Bull flag break"}, {"id": "h33", "openDate": "2025-12-12", "closeDate": "2025-12-15", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "177.10", "fees": 0, "notes": "Breakout retest"}, {"id": "h34", "openDate": "2025-12-16", "closeDate": "2025-12-16", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "496.00", "fees": 0, "notes": "Failed breakout"}, {"id": "h35", "openDate": "2025-12-15", "closeDate": "2025-12-16", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "665.80", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h36", "openDate": "2025-12-16", "closeDate": "2025-12-17", "symbol": "COIN", "direction": "long", "qty": 50, "entry": "318.70", "exit": "336.50", "fees": 0, "notes": "Bull flag break"}, {"id": "h37", "openDate": "2025-12-16", "closeDate": "2025-12-18", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "229.70", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h38", "openDate": "2025-12-16", "closeDate": "2025-12-19", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "660.90", "fees": 0, "notes": "Failed breakout"}, {"id": "h39", "openDate": "2025-12-20", "closeDate": "2025-12-22", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "420.10", "fees": 0, "notes": "Bull flag break"}, {"id": "h40", "openDate": "2025-12-20", "closeDate": "2025-12-23", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "218.00", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h41", "openDate": "2025-12-24", "closeDate": "2025-12-24", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "600.20", "fees": 0, "notes": "Opening range break"}, {"id": "h42", "openDate": "2025-12-24", "closeDate": "2025-12-26", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "506.30", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h43", "openDate": "2025-12-28", "closeDate": "2025-12-29", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "670.80", "fees": 0, "notes": "Opening range break"}, {"id": "h44", "openDate": "2025-12-28", "closeDate": "2025-12-30", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "188.10", "fees": 0, "notes": "Breakout retest"}, {"id": "h45", "openDate": "2025-12-27", "closeDate": "2025-12-30", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "212.80", "fees": 0, "notes": "Failed breakout"}], "ledger.holdings.v1": [{"id": "h1", "symbol": "NVDA", "shares": 30, "cost": 500, "value": 15600, "note": "Core position — riding the trend"}, {"id": "h2", "symbol": "AAPL", "shares": 60, "cost": 188, "value": 11700, "note": ""}, {"id": "h3", "symbol": "AMD", "shares": 45, "cost": 170, "value": 8100, "note": ""}, {"id": "h4", "symbol": "MSFT", "shares": 20, "cost": 405, "value": 8300, "note": ""}, {"id": "h5", "symbol": "PLTR", "shares": 200, "cost": 24, "value": 5200, "note": "Long-term hold"}], "ledger.contrib.v1": {"2025-01": 200, "2025-02": 350, "2025-03": 250, "2025-04": 500, "2025-05": 300, "2025-06": 400, "2025-07": 1500, "2025-08": 350, "2025-09": 450, "2025-10": 300, "2025-11": 250, "2025-12": 600}, "ledger.years.v1": []};</script>
-<script src="lang.js?v=10"></script>
+<script src="lang.js?v=14"></script>
 <script src="i18n.js?v=3"></script>
 <script src="supabase-sync.js?v=43"></script>
 <script src="native.js?v=3"></script>
@@ -313,6 +313,111 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   .pc-c.up { background: color-mix(in srgb, var(--gain) min(100%, calc(var(--pc-lo) + var(--f, 0) * var(--pc-rg) + var(--pc-boost, 0%))), transparent); }
   .pc-c.dn { background: color-mix(in srgb, var(--loss) min(100%, calc(var(--pc-lo) + var(--f, 0) * var(--pc-rg) + var(--pc-boost, 0%))), transparent); }
   .pc-c.sel { --pc-boost: 22%; }
+  /* little moments of satisfaction (Nov 29 2026): the day you just logged fills in, a closed winner glows once */
+  @keyframes fxFill { 0% { background: var(--surface-2); transform: scale(.9); } 55% { transform: scale(1.06); } 100% { transform: none; } }
+  @keyframes fxGlow { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--gain) 55%, transparent); } 100% { box-shadow: 0 0 0 12px transparent; } }
+  #fx-pop { position: fixed; left: 50%; top: calc(14px + env(safe-area-inset-top, 0px)); transform: translateX(-50%); z-index: 2147483000; pointer-events: none;
+    font: 800 34px/1 var(--font-mono); letter-spacing: -1px; padding: 12px 20px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border);
+    box-shadow: 0 18px 40px -14px rgba(0,0,0,.55); animation: fxIn .35s cubic-bezier(.2,1.4,.4,1) both; transition: opacity .4s, transform .4s; font-variant-numeric: tabular-nums; }
+  #fx-pop.up { color: var(--gain); } #fx-pop.dn { color: var(--loss); }
+  #fx-pop.out { opacity: 0; transform: translate(-50%, -12px); }
+  @keyframes fxIn { from { opacity: 0; transform: translate(-50%, -14px) scale(.9); } }
+  .pc-c.fx-fill { animation: fxFill .7s cubic-bezier(.2,.8,.2,1) both; }
+  .pc-c.fx-fill.up { animation: fxFill .7s cubic-bezier(.2,.8,.2,1) both, fxGlow .9s .45s ease-out both; }
+  .tile .value.fx-tick { transition: transform .25s; transform: scale(1.04); }
+  @media (prefers-reduced-motion: reduce) { .pc-c.fx-fill, .pc-c.fx-fill.up { animation: none; } .tile .value.fx-tick { transform: none; } }
+  /* the settled sea-glass palette for the new pieces (same as Settings): buttons --sg, accents --sg-ac */
+  :root { --sg: #44AB9F; --sg-ink: #06201C; --sg-ac: #7FDCCB; --ms-hexbg: #0B1A22; }
+  :root[data-theme="light"] { --sg: #6DD5C0; --sg-ink: #063A30; --sg-ac: #1C9883; --ms-hexbg: #F4F2ED; }
+  @media (prefers-color-scheme: light) { :root:not([data-theme]) { --sg: #6DD5C0; --sg-ink: #063A30; --sg-ac: #1C9883; --ms-hexbg: #F4F2ED; } }
+  /* daily loss limit (Nov 29 2026) */
+  .dl { margin: -6px 0 18px; }
+  .dl-add { width: 100%; display: flex; align-items: center; gap: 12px; text-align: left; background: var(--surface); border: 1px dashed var(--border); border-radius: 14px; padding: 12px 14px; color: var(--ink); font: inherit; cursor: pointer; }
+  .dl-add b { display: block; font-size: 14.5px; } .dl-add small { display: block; color: var(--ink-faint); font-size: 12.5px; margin-top: 2px; } .dl-go { margin-left: auto; color: var(--ink-faint); font-size: 20px; }
+  .dl-ic { flex: none; width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; color: var(--sg-ac); background: color-mix(in srgb, var(--sg) 16%, transparent); }
+  .dl.ok, .dl.warn, .dl.hit { background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 12px 14px; }
+  .dl-row { display: flex; align-items: center; gap: 12px; } .dl-t { flex: 1; min-width: 0; } .dl-t > b { display: block; font-size: 14.5px; } .dl-t small { display: block; color: var(--ink-soft); font-size: 12.5px; margin-top: 2px; } .dl-t small b { color: var(--ink); }
+  .dl-edit { flex: none; width: 34px; height: 34px; border-radius: 10px; border: 1px solid var(--border); background: none; color: var(--ink-soft); display: grid; place-items: center; cursor: pointer; }
+  .dl-bar { height: 6px; border-radius: 6px; background: var(--surface-2); margin-top: 10px; overflow: hidden; } .dl-bar i { display: block; height: 100%; border-radius: 6px; background: var(--sg); transition: width .6s cubic-bezier(.2,.8,.2,1); }
+  .dl.warn { border-color: color-mix(in srgb, #FFB547 60%, var(--border)); background: color-mix(in srgb, #FFB547 8%, var(--surface)); } .dl.warn .dl-ic { color: #FFB547; background: color-mix(in srgb, #FFB547 16%, transparent); } .dl.warn .dl-bar i { background: #FFB547; }
+  .dl.hit { border-color: var(--loss); background: color-mix(in srgb, var(--loss) 10%, var(--surface)); } .dl.hit .dl-ic { color: var(--loss); background: color-mix(in srgb, var(--loss) 16%, transparent); } .dl.hit .dl-bar i { background: var(--loss); } .dl.hit .dl-t > b { color: var(--loss); }
+  .dl.pulse { animation: dlPulse .9s ease 2; } @keyframes dlPulse { 50% { transform: scale(1.02); box-shadow: 0 0 0 6px color-mix(in srgb, var(--loss) 22%, transparent); } }
+  .dl-cal { display: flex; align-items: center; gap: 8px; margin-top: 10px; font-size: 12.5px; color: var(--ink-soft); } .dl-cal .dl-ic { width: 26px; height: 26px; border-radius: 8px; }
+  .pc-c.dl-kept::after { content: ""; position: absolute; top: 4px; right: 4px; width: 5px; height: 5px; border-radius: 50%; background: var(--sg-ac); opacity: .9; }
+  .pc-c.dl-broke { box-shadow: inset 0 0 0 2px var(--loss); } .pc-c.dl-broke::after { content: "!"; position: absolute; top: 2px; right: 5px; font: 800 10px/1 var(--font-mono); color: var(--loss); }
+  #dl-scrim { position: fixed; inset: 0; z-index: 2147483300; display: grid; place-items: center; padding: 18px; background: rgba(3,7,15,.62); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); }
+  .dl-sheet { text-align: left; } .dl-sheet h3 { font-size: 20px; } .dl-sheet p { font-size: 14px; margin-bottom: 14px; }
+  .dl-seg { display: flex; gap: 4px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 4px; margin-bottom: 10px; }
+  .dl-seg button { flex: 1; border: 0; background: none; color: var(--ink-soft); font: 600 13.5px inherit; font-family: inherit; padding: 9px 0; border-radius: 9px; cursor: pointer; } .dl-seg button.on { background: var(--sg); color: var(--sg-ink); } .dl-seg button:disabled { opacity: .4; }
+  .dl-in { display: flex; align-items: center; gap: 6px; background: var(--surface-2); border: 1px solid var(--border); border-radius: 12px; padding: 0 14px; font: 700 22px var(--font-mono); }
+  .dl-in input { flex: 1; min-width: 0; border: 0; background: none; color: var(--ink); font: inherit; padding: 12px 0; outline: none; }
+  .dl-hint { display: block; min-height: 16px; margin-top: 6px; color: var(--ink-faint); font-size: 12.5px; }
+  @media (prefers-reduced-motion: reduce) { .dl.pulse { animation: none; } }
+  /* milestone card (Nov 29 2026) */
+  #ms-scrim { position: fixed; inset: 0; z-index: 2147483300; display: grid; place-items: center; padding: 18px; background: rgba(3,7,15,.62); -webkit-backdrop-filter: blur(4px); backdrop-filter: blur(4px); animation: msFade .25s ease; }
+  .ms-card { width: 100%; max-width: 360px; text-align: center; background: var(--surface); color: var(--ink); border: 1px solid var(--border); border-radius: 22px; padding: 26px 22px 20px; box-shadow: 0 30px 80px -20px rgba(0,0,0,.6); animation: msPop .45s cubic-bezier(.2,1.4,.4,1) both; }
+  .ms-badge { position: relative; width: 104px; height: 104px; margin: 0 auto 20px; border-radius: 50%; display: grid; place-items: center; color: var(--gain); background: color-mix(in srgb, var(--gain) 14%, transparent); border: 2px solid color-mix(in srgb, var(--gain) 70%, transparent); animation: msSpin .8s .15s cubic-bezier(.2,.9,.3,1) both; }
+  .ms-badge svg { width: 50px; height: 50px; }
+  .ms-badge i { display: none; position: absolute; inset: -2px; border-radius: 50%; border: 2px solid var(--gain); opacity: 0; animation: msRing 1.1s .3s ease-out both; }
+  .ms-badge i:nth-child(2) { animation-delay: .5s; } .ms-badge i:nth-child(3) { animation-delay: .7s; border-color: var(--accent, #2FD3E1); }
+  .ms-k { font: 700 10.5px/1 var(--font-mono); letter-spacing: 2.4px; text-transform: uppercase; color: var(--sg-ac); margin-bottom: 8px; }
+  .ms-card h3 { margin: 0 0 6px; font-size: 22px; line-height: 1.2; letter-spacing: -.3px; }
+  .ms-card p { margin: 0; color: var(--ink-soft); font-size: 14.5px; line-height: 1.45; }
+  .ms-stat { display: inline-block; margin-top: 12px; padding: 7px 12px; border-radius: 10px; background: var(--surface-2); font: 700 14px/1 var(--font-mono); color: var(--gain); }
+  .ms-btns { display: flex; gap: 10px; margin-top: 18px; } .ms-btns button { flex: 1; border-radius: 12px; padding: 12px; font: 650 15px inherit; font-family: inherit; cursor: pointer; border: 1px solid var(--border); background: none; color: inherit; }
+  .ms-btns button.pri { background: var(--sg); border-color: var(--sg); color: var(--sg-ink); }
+  @keyframes msFade { from { opacity: 0; } } @keyframes msPop { from { transform: scale(.85) translateY(14px); opacity: 0; } }
+  @keyframes msSpin { from { transform: scale(.4) rotate(-40deg); opacity: 0; } } @keyframes msRing { 0% { transform: scale(1); opacity: .8; } 100% { transform: scale(1.7); opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { #ms-scrim, .ms-card, .ms-badge, .ms-badge i { animation: none !important; } }
+  /* the milestone's insight: one true fact from your own trades */
+  .ms-ins { margin-top: 14px; text-align: left; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); border-left: 3px solid var(--sg); }
+  .ms-ins small { display: block; font: 700 10px/1 var(--font-mono); letter-spacing: 1.8px; text-transform: uppercase; color: var(--sg-ac); margin-bottom: 7px; }
+  .ms-ins p { margin: 0; color: var(--ink); font-size: 14.5px; line-height: 1.45; } .ms-ins p b { color: var(--sg-ac); }
+  .ms-rep { margin-top: 8px; padding: 0; border: 0; background: none; color: var(--ink-soft); font: 600 13px inherit; font-family: inherit; cursor: pointer; }
+  /* milestone v2: medal, shine, candle confetti, the trader's own equity curve */
+  .ms-card.v2 { padding-top: 10px; overflow: hidden; }
+  .ms-hero { position: relative; height: 170px; margin: 0 -22px 4px; }
+  .ms-art { position: absolute; inset: 0; width: 100%; height: 100%; }
+  .ms-art .ms-hex, .ms-art .ms-num { transform-origin: 130px 78px; animation: msMedal .7s cubic-bezier(.2,1.5,.4,1) both; }
+  .ms-art .ms-num { font-family: -apple-system, "SF Pro Display", Helvetica, sans-serif; font-weight: 700; letter-spacing: -.5px; }
+  .ms-art .ms-glow { transform-origin: 130px 78px; animation: msRing 1.6s .5s ease-out infinite; }
+  .ms-art .ms-eq { stroke-dasharray: 520; stroke-dashoffset: 520; animation: msDraw 1.4s .2s ease-out forwards; }
+  .ms-art .ms-shine { animation: msShine 1.6s .7s ease-in-out both; }
+  .ms-conf { position: absolute; left: 50%; top: 46%; width: 0; height: 0; }
+  .ms-conf i { position: absolute; width: 5px; border-radius: 2px; opacity: 0; animation: msBurst 1.1s var(--d) cubic-bezier(.15,.7,.3,1) both; }
+  /* the bezel (Anna Nov 29 2026: "this one is the winner for sure!") - one tick per trade around a dial, win rate in the middle */
+  .ms-card.bz { padding-top: 22px; }
+  .ms-dial { width: 236px; height: 236px; margin: 10px auto 2px; position: relative; }
+  .ms-dial svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+  .ms-dial .rim { fill: none; stroke: var(--border); } .ms-dial .dots { fill: none; stroke: var(--border); stroke-dasharray: 1 4; }
+  .ms-dial line { stroke-linecap: round; } .ms-dial .w { stroke: var(--sg-ac); } .ms-dial .l { stroke: var(--loss); opacity: .8; } .ms-dial .e { stroke: var(--border); }
+  .ms-dial .ptr { fill: var(--sg-ac); }
+  .ms-dial .tk { animation: msTick .28s ease-out both; }
+  @keyframes msTick { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .ms-dial .tk { animation: none; } }
+  .ms-mid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+  .ms-mid b { font: 700 50px/1 var(--font-mono); letter-spacing: -2px; color: var(--sg-ac); font-variant-numeric: tabular-nums; }
+  .ms-mid span { margin-top: 7px; font: 700 10px/1 var(--font-mono); letter-spacing: 2.2px; text-transform: uppercase; color: var(--ink-soft); }
+  .ms-mid em { margin-top: 5px; font: 500 11px/1 var(--font-mono); font-style: normal; color: var(--ink-faint); }
+  .ms-card.bz h3 { margin: 14px 0 5px; font-size: 23px; }
+  .ms-leg { margin-top: 12px; display: flex; justify-content: center; flex-wrap: wrap; gap: 6px 16px; font: 600 11px/1.2 var(--font-mono); color: var(--ink-faint); }
+  .ms-leg i { display: inline-block; width: 2px; height: 10px; border-radius: 1px; margin-right: 6px; vertical-align: -1px; background: var(--sg-ac); }
+  .ms-leg i.l { height: 6px; background: var(--loss); }
+  .ms-card.bz .ms-ins { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; border-left: 0; padding: 11px 14px; }
+  .ms-card.bz .ms-ins small { display: none; }
+  .ms-card.bz .ms-ins p { flex: 1 1 auto; font-size: 14px; color: var(--ink-soft); } .ms-card.bz .ms-ins p b { color: var(--ink); }
+  .ms-card.bz .ms-rep { margin: 0 0 0 auto; color: var(--sg-ac); font-size: 14px; white-space: nowrap; }
+  .ms-wr { margin-top: 14px; display: flex; flex-direction: column; align-items: center; gap: 4px; }
+  .ms-wr b { font: 700 44px/1 var(--font-mono); letter-spacing: -1px; color: var(--sg-ac); font-variant-numeric: tabular-nums; }
+  .ms-wr small { font: 600 11px/1.2 var(--font-mono); letter-spacing: 1.5px; text-transform: uppercase; color: var(--ink-soft); }
+  .ms-chips:empty { display: none; }
+  .ms-chips { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 12px; }
+  .ms-chips span { padding: 7px 12px; border-radius: 999px; font: 700 13px/1 var(--font-mono); color: var(--sg-ac); background: color-mix(in srgb, var(--sg) 14%, transparent); border: 1px solid color-mix(in srgb, var(--sg) 45%, transparent); }
+  @keyframes msMedal { from { transform: scale(.3) rotate(-25deg); opacity: 0; } }
+  @keyframes msDraw { to { stroke-dashoffset: 0; } }
+  @keyframes msShine { from { transform: skewX(-18deg) translateX(0); } to { transform: skewX(-18deg) translateX(330px); } }
+  @keyframes msBurst { 0% { opacity: 0; transform: translate(0, 0) rotate(0); } 15% { opacity: 1; } 100% { opacity: 0; transform: translate(var(--x), calc(var(--y) + 60px)) rotate(var(--r)); } }
+  @media (prefers-reduced-motion: reduce) { .ms-art *, .ms-conf i { animation: none !important; } .ms-art .ms-eq { stroke-dashoffset: 0; } .ms-conf { display: none; } }
   .pc-c.up, .pc-c.dn { text-shadow: var(--pc-sh); } .pc-c.up .d, .pc-c.dn .d { opacity: .5; }
   .pc-c.has { cursor: pointer; }
   .pc-c.today:not(.has) { border-color: var(--ink-faint); }
@@ -695,6 +800,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   </header>
 
   <section class="tiles" id="tiles"></section>
+  <section class="dl" id="dlCard" hidden></section>
 
   <section class="charts">
     <div class="card">
@@ -712,6 +818,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
       <div class="pc-nav"><button type="button" id="calPrev" aria-label="Previous month">&#8249;</button><span id="calLabel"></span><button type="button" id="calNext" aria-label="Next month">&#8250;</button></div></div>
     <div class="pc-sum" id="calSum"></div>
     <div class="pc-grid" id="calGrid"></div>
+    <div class="dl-cal" id="calLimit" hidden></div>
     <div class="pc-day" id="calDay" hidden></div>
   </section>
 
@@ -1433,12 +1540,14 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
 
   // ---------- render ----------
   function render() {
+    FX.before = Array.prototype.map.call(document.querySelectorAll("#tiles .value"), function (e) { return e.textContent; });
     renderYearFilter();
     var yr = selectedYear();
     var allRows = closed();
     var rows = (yr === "all") ? allRows
       : allRows.filter(function (r) { return r.t.closeDate.slice(0, 4) === yr; });
     renderTiles(rows);
+    renderLimit();
     renderEquity(rows);
     renderMonthly(rows);
     renderMonthlyChart(rows, yr);
@@ -1449,6 +1558,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     renderContrib();
     renderWithdrawals();
     if (typeof populateSellHoldings === "function") populateSellHoldings();
+    try { fxAfterRender(); } catch (e) {}
   }
 
   function contribYear() {
@@ -1759,6 +1869,378 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     });
   }
 
+  // ---------- little moments of satisfaction (Nov 29 2026) ----------
+  // After a trade is logged: the stat tiles count up to their new numbers, that day's calendar square fills in with a soft
+  // pop (green days glow once), and the phone gives a gentle buzz: a success buzz for a winning close, a light tap otherwise.
+  var FX = { armed: false, day: null, before: null };
+  function fxReduced() { try { return window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) { return false; } }
+  function celebrate(kind, t) {
+    FX.armed = true; FX.day = t && t.closeDate ? String(t.closeDate).slice(0, 10) : null;
+    try { FX.dlBefore = dlState(t && t.id); } catch (e) {}
+    var pv = kind === "close" && t ? (compute(t).pnl || 0) : null, win = pv > 0;
+    if (pv != null && !fxReduced()) setTimeout(function () { fxPop(pv); }, 120);
+    try { var Hp = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.Haptics;
+      if (Hp) { if (win) Hp.notification({ type: "SUCCESS" }); else Hp.impact({ style: "LIGHT" }); } } catch (e) {}
+  }
+  function fxNum(s) { var m = /^([+\u2212-]?)(\$?)([\d,]*\.?\d+)(.*)$/.exec(String(s || "").trim()); if (!m) return null;
+    var dec = (m[3].split(".")[1] || "").length, v = parseFloat(m[3].replace(/,/g, "")); if (m[1] === "\u2212" || m[1] === "-") v = -v;
+    return { v: v, plus: m[1] === "+", cur: m[2], dec: dec, suf: m[4] }; }
+  function fxFmt(x, v) { var a = Math.abs(v), s = a.toLocaleString("en-US", { minimumFractionDigits: x.dec, maximumFractionDigits: x.dec });
+    return (v < 0 ? "\u2212" : (x.plus && v > 0 ? "+" : "")) + x.cur + s + x.suf; }
+  function fxCount(el, from, to) {
+    var a = fxNum(from), b = fxNum(to); if (!b || !a || a.v === b.v) return;
+    var t0 = null, D = 650; el.textContent = fxFmt(b, a.v); el.classList.add("fx-tick");
+    (function step(ts) { if (t0 === null) t0 = ts; var k = Math.min(1, (ts - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = k < 1 ? fxFmt(b, a.v + (b.v - a.v) * e) : to; if (k < 1) requestAnimationFrame(step); else setTimeout(function () { el.classList.remove("fx-tick"); }, 120); })(performance.now());
+  }
+  // the trade you just closed: its P&L runs up from $0 in a big number at the top of the screen, then fades away
+  function fxPop(v) {
+    var el = document.getElementById("fx-pop"); if (el) el.remove();
+    el = document.createElement("div"); el.id = "fx-pop"; el.setAttribute("translate", "no"); el.setAttribute("aria-hidden", "true"); el.className = v >= 0 ? "up" : "dn";
+    document.body.appendChild(el);
+    var x = { plus: true, cur: "$", dec: Math.abs(v) < 100 && Math.round(v) !== v ? 2 : 0, suf: "" }, t0 = null, D = 800;
+    (function step(ts) { if (t0 === null) t0 = ts; var k = Math.min(1, (ts - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      el.textContent = fxFmt(x, v * e) || "$0"; if (k < 1) requestAnimationFrame(step); else setTimeout(function () { el.classList.add("out"); setTimeout(function () { el.remove(); }, 450); }, 900); })(performance.now());
+  }
+  // opening the app: the stat tiles run up from zero to your numbers, once per launch
+  function fxOpen() {
+    if (FX.opened) return; var vals = document.querySelectorAll("#tiles .value"); if (!vals.length) return; FX.opened = true;
+    if (fxReduced()) return;
+    Array.prototype.forEach.call(vals, function (el) { var b = fxNum(el.textContent); if (b && b.v) fxCount(el, fxFmt(b, 0), el.textContent); });
+  }
+  function fxAfterRender() {
+    if (!FX.opened) setTimeout(fxOpen, 80);
+    if (!FX.armed) return; FX.armed = false;
+    var dl = "off"; try { dl = dlState(); } catch (e) {}
+    if ((dl === "warn" || dl === "hit") && dl !== FX.dlBefore) {   // just crossed 80% or 100% of today's loss limit: one firm buzz, the card pulses
+      try { var Hw = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.Haptics; if (Hw) Hw.notification({ type: dl === "hit" ? "ERROR" : "WARNING" }); } catch (e) {}
+      var dc = document.getElementById("dlCard"); if (dc) { dc.classList.remove("pulse"); void dc.offsetWidth; dc.classList.add("pulse"); if (dc.getBoundingClientRect().top < 0 || dc.getBoundingClientRect().top > innerHeight) dc.scrollIntoView({ behavior: "smooth", block: "center" }); }
+    }
+    if (dl !== "hit") setTimeout(function () { try { msCheck(); } catch (e) {} }, fxReduced() ? 200 : 900);   // after the count-up has been seen; never on a limit-hit moment
+    if (fxReduced()) return;
+    var vals = document.querySelectorAll("#tiles .value"), before = FX.before || [];
+    Array.prototype.forEach.call(vals, function (el, i) { var now = el.textContent; if (before[i] != null && before[i] !== now) fxCount(el, before[i], now); });
+    if (FX.day) { var c = document.querySelector('#calGrid .pc-c[data-day="' + FX.day + '"]'); if (c) { c.classList.remove("fx-fill"); void c.offsetWidth; c.classList.add("fx-fill"); } }
+  }
+
+  // ---------- milestones (Nov 29 2026) ----------
+  // Small, honest wins about the PROCESS (logging, keeping stops, green months), never about trading more or bigger.
+  // Checked right after a trade is logged; a new one shows a badge card with a buzz and a Share button. The share card
+  // shows win rate / R / days only, never dollars. On a device's first run every milestone already reached is recorded
+  // silently, so nobody gets a flood of old badges. Off in the sample-data demo.
+  var MS_KEY = "pnl.milestones.v1";
+  function msLoad() { try { return JSON.parse(localStorage.getItem(MS_KEY)) || null; } catch (e) { return null; } }
+  function msSave(m) { try { localStorage.setItem(MS_KEY, JSON.stringify(m)); } catch (e) {} }
+  function msDemo() { try { return localStorage.getItem("__demo_pnl") === "1"; } catch (e) { return false; } }
+  function msWeekKey(iso) { var d = new Date(iso + "T12:00:00"), m = new Date(d.getFullYear(), d.getMonth(), d.getDate() - (d.getDay() + 6) % 7); return m.getFullYear() + "-" + ("0" + (m.getMonth() + 1)).slice(-2) + "-" + ("0" + m.getDate()).slice(-2); }
+  function msFacts() {
+    var rows = closed(), n = rows.length, wins = rows.filter(function (r) { return r.c.pnl > 0; }).length, f = { n: n, wr: n ? Math.round(wins / n * 100) : 0 };
+    // the stop streak: losing trades in a row (newest back) that had a planned stop and lost no more than ~1R, with no "moved stop" / "no stop" tag
+    var losers = rows.filter(function (r) { return r.c.pnl < 0; }), streak = 0, rs = [];
+    for (var i = losers.length - 1; i >= 0; i--) { var r = losers[i], R = rMultiple(r.t, r.c), mis = r.t.mistakes || [];
+      if (R == null || R < -1.15 || mis.indexOf("Moved stop") >= 0 || mis.indexOf("No stop") >= 0) break; streak++; rs.push(R); }
+    f.stops = streak; f.avgLossR = rs.length ? rs.reduce(function (a, b) { return a + b; }, 0) / rs.length : null;
+    // green months (3+ closed trades, net above zero) and weeks
+    var mo = {}, wk = {};
+    rows.forEach(function (r) { var d = String(r.t.closeDate).slice(0, 10), m = d.slice(0, 7), w = msWeekKey(d);
+      (mo[m] = mo[m] || { n: 0, net: 0, days: {} }); mo[m].n++; mo[m].net += r.c.pnl; mo[m].days[d] = (mo[m].days[d] || 0) + r.c.pnl;
+      (wk[w] = wk[w] || { n: 0, net: 0, w: 0, days: {} }); wk[w].n++; wk[w].net += r.c.pnl; if (r.c.pnl > 0) wk[w].w++; wk[w].days[d] = (wk[w].days[d] || 0) + r.c.pnl; });
+    f.greenMonth = Object.keys(mo).sort().filter(function (k) { return mo[k].n >= 3 && mo[k].net > 0; }).map(function (k) { return { k: k, green: Object.keys(mo[k].days).filter(function (d) { return mo[k].days[d] > 0; }).length }; })[0] || null;
+    var wks = Object.keys(wk).sort(); f.weeks = wks.length;
+    if (wks.length >= 4) { var last = wks[wks.length - 1], L = wk[last], prevBest = Math.max.apply(null, wks.slice(0, -1).map(function (k) { return wk[k].net; }));
+      if (L.net > 0 && L.net > prevBest && L.n >= 2) f.bestWeek = { k: last, wr: Math.round(L.w / L.n * 100), green: Object.keys(L.days).filter(function (d) { return L.days[d] > 0; }).length }; }
+    // the first steps (Anna Nov 29 2026, for people in their 7-day trial): any trade logged, a first green day, 5 trading days journaled
+    var ds = {}; trades.forEach(function (t) { [t.openDate, t.closeDate].forEach(function (x) { x = String(x || "").slice(0, 10); if (x) ds[x] = 1; }); });
+    f.all = trades.length; f.days = Object.keys(ds).length;
+    var dn = {}; rows.forEach(function (r) { var d = String(r.t.closeDate).slice(0, 10); dn[d] = (dn[d] || 0) + r.c.pnl; });
+    f.greenDay = Object.keys(dn).some(function (d) { return dn[d] > 0; });
+    return f;
+  }
+  function msList(f) {   // [id, reached?, title, line, stat] – the most important first
+    var L = [];
+    [250, 100, 50, 10].forEach(function (x) { L.push(["log" + x, f.n >= x, F("{0} trades logged", x), x >= 100 ? T("That’s a real journal. Your numbers now mean something.") : T("Your journal is taking shape."), ""]); });
+    [20, 10, 5].forEach(function (x) { L.push(["stop" + x, f.stops >= x, F("{0} stops respected in a row", x), T("Losses kept small, exactly as planned."), f.avgLossR != null ? F("Average loss {0}R", (Math.round(f.avgLossR * 10) / 10).toFixed(1).replace("-", "−")) : ""]); });
+    if (f.greenMonth) L.push(["greenmonth", true, T("First green month"), T("Your first month in the green."), f.greenMonth.green > 1 ? F("{0} green days", f.greenMonth.green) : ""]);
+    if (f.bestWeek) L.push(["bestweek:" + f.bestWeek.k, true, T("Best week yet"), T("Your best week so far."), f.bestWeek.green > 1 ? F("{0} green days", f.bestWeek.green) : ""]);
+    L.push(["days5", f.days >= 5, F("{0} trading days journaled", 5), T("A habit is forming."), ""]);
+    L.push(["greenday", !!f.greenDay, T("First green day"), T("Your first day in the green."), ""]);
+    L.push(["first", f.all >= 1, T("First trade logged"), T("Your journal has started."), ""]);
+    return L;
+  }
+  function msCheck() {
+    if (msDemo()) return;
+    var f = msFacts(), L = msList(f), m = msLoad(), fresh = [];
+    if (!m && f.all <= 1) m = { done: {}, early: 1 };   // a brand-new journal: its very first trade gets its moment
+    if (!m) { m = { done: {}, early: 1 }; L.forEach(function (x) { if (x[1]) m.done[x[0]] = 1; }); msSave(m); return; }   // first run with older trades: record silently
+    if (!m.early) { m.early = 1; L.forEach(function (x) { if (x[1] && /^(first|greenday|days5)$/.test(x[0])) m.done[x[0]] = 1; }); msSave(m); }   // older journals: the first steps are long behind them
+    L.forEach(function (x) { if (x[1] && !m.done[x[0]]) { fresh.push(x); m.done[x[0]] = 1; } });
+    if (!fresh.length) return; msSave(m);
+    msShow(fresh[0]);                                                              // the most important new one; the rest are recorded
+  }
+  var MS_ICON = { log: '<path d="M7 4h10a2 2 0 0 1 2 2v14l-4-2-3 2-3-2-4 2V6a2 2 0 0 1 2-2z"/><path d="M9 9h6M9 13h4"/>',
+    stop: '<path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/>',
+    greenmonth: '<rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M9 3v4M15 3v4"/><path d="M9 15l2 2 4-4"/>',
+    bestweek: '<path d="M8 21h8M12 17v4M7 4h10v5a5 5 0 0 1-10 0z"/><path d="M17 6h3v2a3 3 0 0 1-3 3M7 6H4v2a3 3 0 0 0 3 3"/>' };
+  function msIcon(id) { var k = id.indexOf("log") === 0 || id === "first" ? "log" : id.indexOf("stop") === 0 ? "stop" : id.indexOf("bestweek") === 0 ? "bestweek" : "greenmonth";
+    return '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">' + MS_ICON[k] + '</svg>'; }
+  function msShow(x) {
+    if (document.getElementById("ms-scrim")) return;
+    try { var Hp = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.Haptics; if (Hp) Hp.notification({ type: "SUCCESS" }); } catch (e) {}
+    var d = document.createElement("div"); d.id = "ms-scrim";
+    d.innerHTML = '<div class="ms-card" role="dialog" aria-modal="true"><div class="ms-badge"><i></i><i></i><i></i>' + msIcon(x[0]) + '</div>' +
+      '<div class="ms-k">' + T("Milestone") + '</div><h3>' + x[2] + '</h3><p>' + x[3] + '</p>' + (x[4] ? '<div class="ms-stat" translate="no">' + x[4] + '</div>' : '') +
+      '<div class="ms-btns"><button type="button" data-a="ok">' + T("Nice!") + '</button><button type="button" class="pri" data-a="share">' + T("Share") + '</button></div></div>';
+    document.body.appendChild(d);
+    d.addEventListener("click", function (e) { if (e.target === d) d.remove(); });
+    d.querySelector('[data-a="ok"]').onclick = function () { d.remove(); };
+    d.querySelector('[data-a="share"]').onclick = function () { msShare(x); };
+  }
+  // the share card: a 1080 x 1350 picture with the badge and the non-dollar stat, shared through the phone's share sheet
+  function msShare(x) {
+    var W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H; var g = c.getContext("2d");
+    var bg = g.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, "#0F2B33"); bg.addColorStop(.55, "#0A1A24"); bg.addColorStop(1, "#071019"); g.fillStyle = bg; g.fillRect(0, 0, W, H);
+    var gl = g.createRadialGradient(W / 2, 520, 40, W / 2, 520, 520); gl.addColorStop(0, "rgba(63,224,176,.28)"); gl.addColorStop(1, "rgba(63,224,176,0)"); g.fillStyle = gl; g.fillRect(0, 0, W, H);
+    g.beginPath(); g.arc(W / 2, 470, 170, 0, 6.2832); g.fillStyle = "rgba(47,211,225,.14)"; g.fill(); g.lineWidth = 6; g.strokeStyle = "#2FD3E1"; g.stroke();
+    var img = new Image(), done = function () {
+      g.save(); g.translate(W / 2 - 96, 470 - 96); g.scale(8, 8); g.strokeStyle = "#7FDCCB"; g.lineWidth = 1.8; g.lineCap = "round"; g.lineJoin = "round";
+      try { var tmp = document.createElement("div"); tmp.innerHTML = msIcon(x[0]); Array.prototype.forEach.call(tmp.querySelectorAll("path,rect"), function (p) {
+        if (p.tagName.toLowerCase() === "rect") { g.strokeRect(+p.getAttribute("x"), +p.getAttribute("y"), +p.getAttribute("width"), +p.getAttribute("height")); } else g.stroke(new Path2D(p.getAttribute("d"))); }); } catch (e) {}
+      g.restore();
+      g.textAlign = "center"; g.fillStyle = "#7FDCCB"; g.font = "600 34px ui-monospace, Menlo, monospace"; g.fillText(T("MILESTONE").split("").join(" "), W / 2, 760);
+      g.fillStyle = "#EAF2FB"; g.font = "800 76px -apple-system, Helvetica, Arial, sans-serif"; msWrap(g, x[2], W / 2, 860, 940, 86);
+      if (x[4]) { g.fillStyle = "#3FE0B0"; g.font = "700 52px -apple-system, Helvetica, Arial, sans-serif"; g.fillText(x[4], W / 2, 1040); }
+      g.fillStyle = "#93A4BF"; g.font = "500 36px -apple-system, Helvetica, Arial, sans-serif"; g.fillText(T("Tracked with P&L · Stock Trading Journal"), W / 2, 1230);
+      g.fillStyle = "#66768F"; g.font = "500 30px -apple-system, Helvetica, Arial, sans-serif"; g.fillText("financelog.app", W / 2, 1282);
+      if (img.width) { g.save(); msRound(g, 70, 70, 96, 96, 22); g.clip(); g.drawImage(img, 70, 70, 96, 96); g.restore(); g.textAlign = "left"; g.fillStyle = "#EAF2FB"; g.font = "800 44px -apple-system, Helvetica, Arial, sans-serif"; g.fillText("P&L", 186, 132); }
+      var url = c.toDataURL("image/png"), b64 = url.split(",")[1], name = "pnl-milestone.png";
+      var Cp = window.Capacitor, P = Cp && Cp.Plugins || {};
+      if (Cp && Cp.isNativePlatform && Cp.isNativePlatform() && P.Filesystem && P.Share) {
+        P.Filesystem.writeFile({ path: name, data: b64, directory: "CACHE" }).then(function (r) { return P.Share.share({ title: x[2], files: [r.uri], dialogTitle: T("Share") }); }).catch(function () {});
+        return; }
+      try { var bin = atob(b64), u8 = new Uint8Array(bin.length); for (var q = 0; q < bin.length; q++) u8[q] = bin.charCodeAt(q);
+        var file = new File([u8], name, { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: x[2] }).catch(function () {});
+        else { var a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove(); } } catch (e) {}
+    };
+    img.onload = done; img.onerror = done; img.src = "icon-512.png";
+  }
+  function msRound(g, x, y, w, h, r) { g.beginPath(); g.moveTo(x + r, y); g.arcTo(x + w, y, x + w, y + h, r); g.arcTo(x + w, y + h, x, y + h, r); g.arcTo(x, y + h, x, y, r); g.arcTo(x, y, x + w, y, r); g.closePath(); }
+  function msWrap(g, s, x, y, max, lh) { var w = String(s).split(" "), line = "", lines = []; w.forEach(function (t) { var tst = line ? line + " " + t : t; if (g.measureText(tst).width > max && line) { lines.push(line); line = t; } else line = tst; }); lines.push(line); lines.forEach(function (l, i) { g.fillText(l, x, y + i * lh); }); return lines.length; }
+  // ---- milestone look v2 (Anna: "make it more unique"): a hexagon medal with the number, a shine, candle confetti, and the
+  //      trader's OWN equity curve (shape only, no dollars) glowing behind it. The share card uses the same pieces.
+  function msMedalText(id) { var m = /^(log|stop|days)(\d+)$/.exec(id); if (m) return m[2]; if (id === "greenmonth" || id === "greenday" || id === "first") return "1st"; return "BEST"; }
+  function msCurve(n) {   // the equity curve as n points between 0 and 1 (cumulative realized P&L, shape only)
+    var c = 0, pts = closed().map(function (r) { c += r.c.pnl || 0; return c; }); if (pts.length < 8) return null;   // too few trades draw as blocky steps
+    var lo = Math.min.apply(null, pts.concat([0])), hi = Math.max.apply(null, pts.concat([0])), out = [];
+    for (var i = 0; i < n; i++) { var v = pts[Math.round(i * (pts.length - 1) / (n - 1))]; out.push(hi > lo ? (v - lo) / (hi - lo) : .5); }
+    return out;
+  }
+  function msHex(cx, cy, r) { var p = []; for (var i = 0; i < 6; i++) { var a = Math.PI / 180 * (60 * i - 90); p.push((cx + r * Math.cos(a)).toFixed(1) + "," + (cy + r * Math.sin(a)).toFixed(1)); } return p.join(" "); }
+  function msMedalSvg(x) {
+    var t = msMedalText(x[0]), small = t.length > 2, cv = msCurve(40), line = "";
+    if (cv) line = '<polyline class="ms-eq" points="' + cv.map(function (v, i) { return (i * 260 / 39).toFixed(1) + "," + (150 - v * 70).toFixed(1); }).join(" ") + '" fill="none" style="stroke:var(--sg-ac)" stroke-width="1.4" opacity=".55" stroke-linejoin="round" stroke-linecap="round"/>';
+    return '<svg viewBox="0 0 260 170" class="ms-art" aria-hidden="true"><defs>' +
+      '<linearGradient id="msg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--sg-ac)"/><stop offset="1" style="stop-color:var(--sg)"/></linearGradient>' +
+      '<linearGradient id="msq" x1="0" x2="1"><stop offset="0" style="stop-color:var(--sg-ac);stop-opacity:0"/><stop offset=".35" style="stop-color:var(--sg-ac);stop-opacity:.5"/><stop offset="1" style="stop-color:var(--sg-ac)"/></linearGradient>' +
+      '<linearGradient id="msh" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>' +
+      '<clipPath id="msc"><polygon points="' + msHex(130, 78, 54) + '"/></clipPath></defs>' + line +
+      '<polygon class="ms-hex" points="' + msHex(130, 78, 60) + '" fill="none" style="stroke:var(--sg-ac)" stroke-width="1" opacity=".55"/>' +
+      '<polygon class="ms-hex" points="' + msHex(130, 78, 54) + '" style="fill:var(--ms-hexbg);stroke:var(--sg-ac)" stroke-width="2"/>' +
+      '<text x="130" y="' + (small ? 89 : 95) + '" text-anchor="middle" class="ms-num" font-size="' + (small ? 28 : 44) + '" style="fill:var(--sg-ac)">' + t + '</text>' +
+      '</svg>';
+  }
+  function msConfetti() { var s = ""; for (var i = 0; i < 18; i++) { var a = (i / 18) * 6.283 + Math.random() * .3, d = 70 + Math.random() * 70, g = i % 3;
+      s += '<i style="--x:' + (Math.cos(a) * d).toFixed(0) + 'px;--y:' + (Math.sin(a) * d - 30).toFixed(0) + 'px;--r:' + (Math.random() * 160 - 80).toFixed(0) + 'deg;--d:' + (Math.random() * .25).toFixed(2) + 's;height:' + (8 + Math.random() * 10).toFixed(0) + 'px;background:' + (g === 0 ? "var(--sg-ac)" : g === 1 ? "var(--sg)" : "#FFB547") + '"></i>'; }
+    return '<div class="ms-conf">' + s + '</div>'; }
+  // ---- the milestone's gift (Anna Nov 29 2026): one TRUE fact from the trader's own trades, shown on the medal card.
+  //      Each kind of milestone prefers the fact that fits it; a fact only appears when there is enough data behind it.
+  //      Free users get a quiet "See your full report" link (the Pro Trading Report); Pro users get "Open your report".
+  function msInsight(id) {
+    var rows = closed(), loc = (window.I18N && I18N.lang && I18N.lang !== "en") ? I18N.lang : "en-US", facts = {};
+    var grp = function (keyFn) { var g = {}; rows.forEach(function (r) { var k = keyFn(r); if (!k) return; var x = g[k] || (g[k] = { k: k, n: 0, w: 0, net: 0 }); x.n++; x.net += r.c.pnl || 0; if (r.c.pnl > 0) x.w++; }); return Object.keys(g).map(function (k) { return g[k]; }); };
+    var best = function (list) { return list.filter(function (x) { return x.n >= 3 && x.net > 0; }).sort(function (a, b) { return b.net - a.net; })[0]; };
+    var s = best(grp(function (r) { return setupOf(r.t); }));
+    if (s) facts.setup = F("Your best setup so far: {0}, {1}% win rate.", "<b>" + esc(T(s.k)) + "</b>", Math.round(s.w / s.n * 100));
+    var d = best(grp(function (r) { var c = String(r.t.closeDate || "").slice(0, 10); return c ? String(new Date(c + "T12:00:00").getDay()) : null; }));
+    if (d) { var ref = new Date(2026, 0, 4 + (+d.k)); facts.day = F("Your strongest day of the week: {0}.", "<b>" + ref.toLocaleDateString(loc, { weekday: "long" }) + "</b>"); }   // Jan 4 2026 was a Sunday: + the weekday number
+    var sym = best(grp(function (r) { var k = String(r.t.symbol || "").toUpperCase(); return k && k !== "REALIZED P&L" ? k : null; }));   // plain P&L entries are not a ticker
+    if (sym) facts.sym = F("Your best ticker so far: {0}.", '<b translate="no">' + esc(sym.k) + "</b>");
+    var Rs = rows.map(function (r) { return rMultiple(r.t, r.c); }).filter(function (v) { return v != null; }), W = Rs.filter(function (v) { return v > 0; }), L = Rs.filter(function (v) { return v < 0; });
+    if (W.length >= 3 && L.length >= 3) { var aw = W.reduce(function (a, b) { return a + b; }, 0) / W.length, al = L.reduce(function (a, b) { return a + b; }, 0) / L.length, f1 = function (v) { return (Math.round(v * 10) / 10).toFixed(1); };
+      if (Math.abs(al) < aw) facts.r = F("Your average loss is {0}R, smaller than your average win of {1}R.", "<b>−" + f1(Math.abs(al)) + "</b>", "<b>+" + f1(aw) + "</b>"); }
+    if (rows.length >= 20) { var wr = function (a) { return Math.round(a.filter(function (r) { return r.c.pnl > 0; }).length / a.length * 100); }, a1 = wr(rows.slice(-10)), a0 = wr(rows.slice(-20, -10));
+      if (a1 > a0) facts.trend = F("Your win rate in your last 10 trades: {0}%, up from {1}%.", "<b>" + a1 + "</b>", a0); }
+    var order = /^stop/.test(id) ? ["r", "setup", "day", "trend", "sym"] : id === "greenmonth" ? ["day", "setup", "sym", "trend", "r"] : /^bestweek/.test(id) ? ["trend", "day", "setup", "sym", "r"] : ["setup", "sym", "day", "trend", "r"];
+    for (var i = 0; i < order.length; i++) if (facts[order[i]]) return facts[order[i]];
+    return "";
+  }
+  function msInsightHtml(id) {
+    var t = msInsight(id); if (!t) return "";
+    var pro = !!window.__pnlPro || (function () { try { return localStorage.getItem("__demo_pnl") === "1"; } catch (e) { return false; } })() || !window.__requirePro;
+    return '<div class="ms-ins"><small>' + T("Your insight") + '</small><p>' + t + '</p><button type="button" class="ms-rep" data-a="rep">' + T(pro ? "Report" : "Full report") + ' ›</button></div>';
+  }
+  function msOpenReport(d) {
+    if (d) d.remove();
+    var go = function () { var el = document.getElementById("statsCard"); if (el) el.scrollIntoView({ behavior: "smooth", block: "start" }); };
+    if (window.__requirePro && !window.__pnlPro) window.__requirePro("report", function () { render(); setTimeout(go, 200); }); else go();
+  }
+
+  // Anna: "the win rate matters most to traders and gets people's attention" - it is the big number on every milestone,
+  // in the middle of a dial with one tick per closed trade (green = win, short red = loss), clockwise from the top.
+  function msRing(x) {
+    var f = msFacts(), rows = closed(), wk = /^bestweek/.test(x[0]) && f.bestWeek;
+    if (wk) rows = rows.filter(function (r) { return msWeekKey(String(r.t.closeDate).slice(0, 10)) === f.bestWeek.k; });
+    var n = rows.length, w = rows.filter(function (r) { return r.c.pnl > 0; }).length;
+    return { res: rows.slice(-400).map(function (r) { return r.c.pnl > 0; }), n: n, w: w, wr: n ? Math.round(w / n * 100) : 0,
+      label: wk ? T("Win rate this week") : T("Win rate"), has: wk ? n >= 1 : n >= 3 };   // under 3 trades a win rate means nothing yet
+  }
+  function msWin(x) { var g = msRing(x); return g.has ? g : null; }
+  function msNum(x) { var t = msMedalText(x[0]); return /^\d+$/.test(t) ? t : ""; }
+  function msDial(g, x) {   // the in-app dial (SVG, 236 x 236)
+    var N = g.res.length, slots = Math.max(N, 40), c = 118, out = "", sw = Math.min(2.2, 2 * Math.PI * 104 / slots * .62).toFixed(2);
+    for (var i = 0; i < slots; i++) {
+      var a = -Math.PI / 2 + (i + .5) / slots * Math.PI * 2, win = g.res[i], r1 = 104, r2 = i >= N ? 100 : win ? 88 : 96;
+      var cls = i >= N ? "e" : win ? "w tk" : "l tk", dl = i < N ? ' style="animation-delay:' + (250 + Math.round(i / N * 1000)) + 'ms"' : "";
+      out += '<line class="' + cls + '"' + dl + ' stroke-width="' + sw + '" x1="' + (c + r1 * Math.cos(a)).toFixed(1) + '" y1="' + (c + r1 * Math.sin(a)).toFixed(1) + '" x2="' + (c + r2 * Math.cos(a)).toFixed(1) + '" y2="' + (c + r2 * Math.sin(a)).toFixed(1) + '"/>';
+    }
+    var mid = g.has ? '<b>' + g.wr + '%</b><span>' + g.label + '</span><em>' + F("{0} of {1} trades", g.w, g.n) + '</em>' : '<b>' + msMedalText(x[0]) + '</b>';
+    return '<div class="ms-dial"><svg viewBox="0 0 236 236" aria-hidden="true"><circle class="rim" cx="118" cy="118" r="113"/><circle class="dots" cx="118" cy="118" r="80"/>' + out +
+      '<path class="ptr" d="M118 2l5 8h-10z"/></svg><div class="ms-mid" translate="no">' + mid + '</div></div>';
+  }
+  msShow = function (x) {
+    if (document.getElementById("ms-scrim")) return;
+    try { var Hp = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.Haptics; if (Hp) Hp.notification({ type: "SUCCESS" }); } catch (e) {}
+    var g = msRing(x), num = msNum(x);
+    var d = document.createElement("div"); d.id = "ms-scrim";
+    d.innerHTML = '<div class="ms-card v2 bz" role="dialog" aria-modal="true"><div class="ms-k">' + T("Milestone unlocked") + (num ? " · " + num : "") + '</div>' + msDial(g, x) +
+      '<h3>' + x[2] + '</h3><p>' + x[3] + '</p>' +
+      (g.res.length ? '<div class="ms-leg"><span><i></i>' + T("win") + '</span><span><i class="l"></i>' + T("loss") + '</span><span>' + T("one tick = one trade") + '</span></div>' : '') +
+      msInsightHtml(x[0]) +
+      '<div class="ms-btns"><button type="button" data-a="ok">' + T("Nice!") + '</button><button type="button" class="pri" data-a="share">' + T("Share") + '</button></div></div>';
+    document.body.appendChild(d);
+    d.addEventListener("click", function (e) { if (e.target === d) d.remove(); });
+    d.querySelector('[data-a="ok"]').onclick = function () { d.remove(); };
+    d.querySelector('[data-a="share"]').onclick = function () { msShare(x); };
+    var rp = d.querySelector('[data-a="rep"]'); if (rp) rp.onclick = function () { msOpenReport(d); };
+    try { msCountUp(d); } catch (e) {}
+  };
+  // Anna: "animated growing numbers are very satisfying" - every number on the card (medal, chips, insight) runs up from 0
+  function msCountUp(d) {
+    if (fxReduced()) return;
+    var nodes = [], re = /\d+(?:\.\d+)?/g;
+    Array.prototype.forEach.call(d.querySelectorAll(".ms-mid b, .ms-mid em, .ms-ins p b, .ms-ins p"), function (el) {
+      Array.prototype.forEach.call(el.childNodes, function (n) { if (n.nodeType === 3 && /\d/.test(n.nodeValue) && !(el.tagName.toLowerCase() === "b" && el.parentNode.className === "ms-mid" && /[a-z]/i.test(n.nodeValue))) nodes.push({ n: n, s: n.nodeValue }); });
+    });
+    if (!nodes.length) return;
+    var fmt = function (s, k) { return s.replace(re, function (m) { var dec = (m.split(".")[1] || "").length, v = parseFloat(m) * k; return dec ? v.toFixed(dec) : String(Math.round(v)); }); };
+    nodes.forEach(function (x) { x.n.nodeValue = fmt(x.s, 0); });
+    var t0 = null, D = 1100, delay = 250;
+    setTimeout(function () { requestAnimationFrame(function step(ts) { if (t0 === null) t0 = ts; var k = Math.min(1, (ts - t0) / D), e = 1 - Math.pow(1 - k, 3);
+      nodes.forEach(function (x) { x.n.nodeValue = k < 1 ? fmt(x.s, e) : x.s; }); if (k < 1) requestAnimationFrame(step); }); }, delay);
+  }
+  msShare = function (x) {
+    var W = 1080, H = 1350, c = document.createElement("canvas"); c.width = W; c.height = H; var g = c.getContext("2d"), SG = "#7FDCCB", LS = "#FF5C72", RIM = "#26324E";
+    g.fillStyle = "#0B1322"; g.fillRect(0, 0, W, H);
+    g.strokeStyle = "rgba(127,220,203,.25)"; g.lineWidth = 2; g.strokeRect(40, 40, W - 80, H - 80);   // a fine frame
+    var cx = W / 2, cy = 520, rg = msRing(x), num = msNum(x), N = rg.res.length, slots = Math.max(N, 40);
+    g.textAlign = "center"; g.fillStyle = SG; g.font = "700 28px ui-monospace, Menlo, monospace";
+    g.fillText((T("Milestone unlocked") + (num ? " · " + num : "")).toUpperCase().split("").join(" ").replace(/ {3}/g, "   "), cx, 150);
+    g.beginPath(); g.arc(cx, cy, 318, 0, 6.2832); g.strokeStyle = RIM; g.lineWidth = 2; g.stroke();
+    g.setLineDash([3, 12]); g.beginPath(); g.arc(cx, cy, 228, 0, 6.2832); g.stroke(); g.setLineDash([]);
+    g.lineCap = "round"; g.lineWidth = Math.min(6, 2 * Math.PI * 295 / slots * .6);
+    for (var i = 0; i < slots; i++) { var a = -Math.PI / 2 + (i + .5) / slots * Math.PI * 2, win = rg.res[i], r1 = 295, r2 = i >= N ? 284 : win ? 250 : 272;
+      g.strokeStyle = i >= N ? RIM : win ? SG : LS; g.globalAlpha = i < N && !win ? .85 : 1;
+      g.beginPath(); g.moveTo(cx + r1 * Math.cos(a), cy + r1 * Math.sin(a)); g.lineTo(cx + r2 * Math.cos(a), cy + r2 * Math.sin(a)); g.stroke(); }
+    g.globalAlpha = 1; g.fillStyle = SG; g.beginPath(); g.moveTo(cx, cy - 336); g.lineTo(cx + 14, cy - 314); g.lineTo(cx - 14, cy - 314); g.closePath(); g.fill();
+    if (rg.has) {
+      g.fillStyle = SG; g.font = "700 170px ui-monospace, Menlo, monospace"; g.fillText(rg.wr + "%", cx, cy + 40);
+      g.fillStyle = "#94A4BF"; g.font = "700 30px ui-monospace, Menlo, monospace"; g.fillText(rg.label.toUpperCase().split("").join(" "), cx, cy + 105);
+      g.fillStyle = "#647294"; g.font = "500 30px ui-monospace, Menlo, monospace"; g.fillText(F("{0} of {1} trades", rg.w, rg.n), cx, cy + 152);
+    } else { var mt = msMedalText(x[0]); g.fillStyle = SG; g.font = "700 " + (mt.length > 2 ? 140 : 180) + "px ui-monospace, Menlo, monospace"; g.fillText(mt, cx, cy + 60); }
+    g.fillStyle = "#EAF2FB"; g.font = "700 72px -apple-system, Helvetica, Arial, sans-serif"; var tl = msWrap(g, x[2], cx, 960, 900, 82), y = 960 + (tl - 1) * 82 + 62;
+    g.fillStyle = "#94A4BF"; g.font = "400 36px -apple-system, Helvetica, Arial, sans-serif"; y += (msWrap(g, x[3], cx, y, 880, 46) - 1) * 46;
+    if (N && y < 1110) {   // the legend: what one tick means
+      g.font = "600 26px ui-monospace, Menlo, monospace"; var lw = T("win"), ll = T("loss"), lt = T("one tick = one trade"), sp = 46,
+        tw = 14 + g.measureText(lw).width + sp + 14 + g.measureText(ll).width + sp + g.measureText(lt).width, lx = cx - tw / 2, ly = y + 72;
+      g.textAlign = "left"; g.fillStyle = SG; g.fillRect(lx, ly - 22, 4, 24); g.fillStyle = "#647294"; g.fillText(lw, lx + 14, ly); lx += 14 + g.measureText(lw).width + sp;
+      g.fillStyle = LS; g.fillRect(lx, ly - 13, 4, 15); g.fillStyle = "#647294"; g.fillText(ll, lx + 14, ly); lx += 14 + g.measureText(ll).width + sp;
+      g.fillText(lt, lx, ly); g.textAlign = "center";
+    }
+    var img = new Image(), done = function () {
+      if (img.width) { g.save(); msRound(g, cx - 210, 1236, 64, 64, 15); g.clip(); g.drawImage(img, cx - 210, 1236, 64, 64); g.restore(); }
+      g.textAlign = "left"; g.fillStyle = "#EAF2FB"; g.font = "800 36px -apple-system, Helvetica, Arial, sans-serif"; g.fillText("P&L", cx - 130, 1270);
+      g.fillStyle = "#93A4BF"; g.font = "500 28px -apple-system, Helvetica, Arial, sans-serif"; g.fillText(T("Stock Trading Journal") + " · financelog.app", cx - 130, 1304);
+      var url = c.toDataURL("image/png"), b64 = url.split(",")[1], name = "pnl-milestone.png", Cp = window.Capacitor, P = Cp && Cp.Plugins || {};
+      if (Cp && Cp.isNativePlatform && Cp.isNativePlatform() && P.Filesystem && P.Share) {
+        P.Filesystem.writeFile({ path: name, data: b64, directory: "CACHE" }).then(function (r) { return P.Share.share({ title: x[2], files: [r.uri], dialogTitle: T("Share") }); }).catch(function () {}); return; }
+      try { var bin = atob(b64), u8 = new Uint8Array(bin.length); for (var q = 0; q < bin.length; q++) u8[q] = bin.charCodeAt(q);
+        var file = new File([u8], name, { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) navigator.share({ files: [file], title: x[2] }).catch(function () {});
+        else { var a = document.createElement("a"); a.href = url; a.download = name; document.body.appendChild(a); a.click(); a.remove(); } } catch (e) {}
+    };
+    img.onload = done; img.onerror = done; img.src = "icon-512.png";
+  };
+
+  window.__pnlMilestoneTest = function (id) { var L = msList(msFacts()); var x = L.filter(function (q) { return q[0] === id; })[0] || L[0]; msShow(x); return x; };   // checks only
+
+  // ---------- daily loss limit guard (Nov 29 2026) ----------
+  // The trader sets a limit ($ or % of the account). A card under the stats shows today's losses against it: calm under 80%,
+  // amber from 80%, red at 100% ("Daily limit reached. Done for today."). Crossing a line buzzes once. The calendar marks every
+  // trading day that stayed inside the limit. Free for everyone: it protects money. Stored on this device.
+  var DL_KEY = "pnl.dailyLimit.v1";
+  var DL_SHIELD = '<svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.6-7 9-4-1.4-7-4.5-7-9V6z"/></svg>';
+  function dlGet() { try { var L = JSON.parse(localStorage.getItem(DL_KEY)); return L && L.v > 0 ? L : null; } catch (e) { return null; } }
+  function dlPut(L) { try { if (L) localStorage.setItem(DL_KEY, JSON.stringify(L)); else localStorage.removeItem(DL_KEY); } catch (e) {} }
+  function dlAcct() { return (Number(investedTotal) || 0) + (Number(cash) || 0); }
+  function dlAmount(L) { if (!L) return 0; if (L.type === "%") { var a = dlAcct(); return a > 0 ? a * L.v / 100 : 0; } return L.v; }
+  function dlToday(skip) { var day = toISO(new Date()), net = 0, n = 0; closed().forEach(function (r) { if (skip && r.t.id === skip) return; if (String(r.t.closeDate).slice(0, 10) === day) { net += r.c.pnl; n++; } }); return { net: net, n: n }; }
+  function dlState(skip) { var A = dlAmount(dlGet()); if (!A) return "off"; var u = Math.max(0, -dlToday(skip).net) / A; return u >= 1 ? "hit" : u >= .8 ? "warn" : "ok"; }
+  function renderLimit() {
+    var el = document.getElementById("dlCard"); if (!el) return;
+    var L = dlGet(), A = dlAmount(L); el.hidden = false;
+    if (!L || !A) {
+      el.className = "dl none";
+      el.innerHTML = '<button type="button" class="dl-add" id="dlEdit"><span class="dl-ic">' + DL_SHIELD + '</span><span><b>' + T("Set a daily loss limit") + '</b><small>' + T("Know when to stop for the day. We’ll warn you at 80%.") + '</small></span><span class="dl-go">›</span></button>';
+    } else {
+      var d = dlToday(), used = Math.max(0, -d.net), u = used / A, st = u >= 1 ? "hit" : u >= .8 ? "warn" : "ok";
+      var lim = money(A) + (L.type === "%" ? " (" + L.v + "%)" : "");
+      var head = st === "hit" ? T("Daily limit reached. Done for today.") : st === "warn" ? T("Careful: 80% of today’s limit used.") : T("Daily loss limit");
+      var sub = d.n ? F("Today {0} of {1} limit", B((d.net < 0 ? "−" : d.net > 0 ? "+" : "") + money(Math.abs(d.net))), B(lim)) : F("No trades today · limit {0}", B(lim));
+      el.className = "dl " + st;
+      el.innerHTML = '<div class="dl-row"><span class="dl-ic">' + DL_SHIELD + '</span><div class="dl-t"><b>' + head + '</b><small>' + sub + '</small></div>' +
+        '<button type="button" class="dl-edit" id="dlEdit" aria-label="' + T("Edit the limit") + '"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></button></div>' +
+        '<div class="dl-bar"><i style="width:' + Math.min(100, u * 100).toFixed(1) + '%"></i></div>';
+    }
+    document.getElementById("dlEdit").onclick = dlEditor;
+  }
+  function dlEditor() {
+    var L = dlGet() || { type: "$", v: "" }, d = document.createElement("div"); d.id = "dl-scrim";
+    var acct = dlAcct();
+    d.innerHTML = '<div class="ms-card dl-sheet" role="dialog" aria-modal="true"><div class="ms-k">' + T("Daily loss limit") + '</div><h3>' + T("How much can you lose in one day?") + '</h3>' +
+      '<p>' + T("When today’s losses reach this amount, stop trading for the day. The card warns you at 80% and the calendar shows the days you stayed inside it.") + '</p>' +
+      '<div class="dl-seg"><button type="button" data-t="$">' + T("Dollars") + '</button><button type="button" data-t="%"' + (acct > 0 ? '' : ' disabled') + '>' + T("% of account") + '</button></div>' +
+      '<div class="dl-in"><span id="dlPre">$</span><input id="dlVal" type="number" inputmode="decimal" min="0" step="any" value="' + (L.v || "") + '" placeholder="200"><span id="dlSuf"></span></div>' +
+      '<small class="dl-hint" id="dlHint"></small>' +
+      '<div class="ms-btns">' + (dlGet() ? '<button type="button" data-a="rm">' + T("Remove") + '</button>' : '<button type="button" data-a="x">' + T("Cancel") + '</button>') + '<button type="button" class="pri" data-a="save">' + T("Save") + '</button></div></div>';
+    document.body.appendChild(d);
+    var type = L.type === "%" && acct > 0 ? "%" : "$", inp = d.querySelector("#dlVal");
+    function draw() {
+      Array.prototype.forEach.call(d.querySelectorAll(".dl-seg button"), function (b) { b.classList.toggle("on", b.getAttribute("data-t") === type); });
+      d.querySelector("#dlPre").textContent = type === "$" ? "$" : ""; d.querySelector("#dlSuf").textContent = type === "%" ? "%" : "";
+      inp.placeholder = type === "$" ? "200" : "2";
+      var v = parseFloat(inp.value), h = d.querySelector("#dlHint");
+      h.textContent = type === "%" && v > 0 ? F("= {0} of your {1} account", money(acct * v / 100), money(acct)) : type === "%" ? "" : (acct > 0 && v > 0 ? F("= {0}% of your account", (Math.round(v / acct * 1000) / 10)) : "");
+    }
+    Array.prototype.forEach.call(d.querySelectorAll(".dl-seg button"), function (b) { b.onclick = function () { if (b.disabled) return; type = b.getAttribute("data-t"); draw(); }; });
+    inp.oninput = draw; draw();
+    var close = function () { d.remove(); };
+    d.addEventListener("click", function (e) { if (e.target === d) close(); });
+    var x = d.querySelector('[data-a="x"]'); if (x) x.onclick = close;
+    var rm = d.querySelector('[data-a="rm"]'); if (rm) rm.onclick = function () { dlPut(null); close(); render(); };
+    d.querySelector('[data-a="save"]').onclick = function () { var v = parseFloat(inp.value); if (!(v > 0) || (type === "%" && v > 100)) { inp.focus(); return; } dlPut({ type: type, v: v }); close(); render(); };
+    setTimeout(function () { try { inp.focus(); } catch (e) {} }, 250);
+  }
+
   function renderTiles(rows) {
     var net = 0, wins = 0, grossWin = 0, grossLoss = 0, best = null, worst = null, daysSum = 0, dCount = 0;
     rows.forEach(function (r) {
@@ -1971,7 +2453,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     var wkEnd = Object.keys(days).some(function (k) { var g = new Date(k + "T12:00:00").getDay(); return g === 0 || g === 6; }), cols = wkEnd ? 7 : 5;
     host.style.gridTemplateColumns = "repeat(" + cols + ", minmax(0, 1fr)) minmax(0, 1.15fr)";
     ["Mon", "Tue", "Wed", "Thu", "Fri", "Sat", "Sun"].slice(0, cols).concat(["Week"]).forEach(function (h) { html += '<div class="pc-h">' + h + '</div>'; });
-    var cells = Math.ceil((lead + dim) / 7) * 7, wk = 0, wkN = 0, rowHas = false, row = "";
+    var cells = Math.ceil((lead + dim) / 7) * 7, wk = 0, wkN = 0, rowHas = false, row = "", dlDays = 0, dlKept = 0;
     for (var i = 0; i < cells; i++) {
       var dn = i - lead + 1, dow = i % 7, cell = "";
       if (dn < 1 || dn > dim) cell = '<div class="pc-c out"></div>';
@@ -1982,7 +2464,9 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
         if (o) {
           wk += o.pnl; wkN += o.n;
           var fill = Math.min(1, Math.abs(o.pnl) / maxA).toFixed(3);              // 0–1 → colour strength (CSS, per theme)
-          cell = '<button type="button" class="pc-c has ' + (o.pnl >= 0 ? "up" : "dn") + (isToday ? " today" : "") + (calSel === key ? " sel" : "") + '" data-day="' + key + '" style="--f:' + fill + '" aria-label="' + key + ': ' + signed(o.pnl) + ', ' + o.n + ' trade' + (o.n > 1 ? "s" : "") + '">' +
+          var dlA = dlAmount(dlGet()), dlMark = dlA ? (-o.pnl >= dlA ? " dl-broke" : " dl-kept") : "";
+          if (dlA) { dlDays++; if (-o.pnl < dlA) dlKept++; }
+          cell = '<button type="button" class="pc-c has ' + (o.pnl >= 0 ? "up" : "dn") + dlMark + (isToday ? " today" : "") + (calSel === key ? " sel" : "") + '" data-day="' + key + '" style="--f:' + fill + '" aria-label="' + key + ': ' + signed(o.pnl) + ', ' + o.n + ' trade' + (o.n > 1 ? "s" : "") + '">' +
             '<span class="d">' + dn + '</span><span class="v">' + calShort(o.pnl) + '</span><span class="t" translate="no">' + calTrades(o.n) + '</span></button>';
         } else cell = '<div class="pc-c' + (isToday ? " today" : "") + '"><span class="d">' + dn + '</span></div>';
       }
@@ -1996,6 +2480,8 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
       }
     }
     host.innerHTML = html;
+    var cl = document.getElementById("calLimit");   // daily loss limit: how many trading days this month stayed inside it
+    if (cl) { cl.hidden = !dlDays; if (dlDays) cl.innerHTML = '<span class="dl-ic">' + DL_SHIELD + '</span>' + F("Loss limit kept on {0} of {1} trading days", B(dlKept), B(dlDays)); }
     var box = document.getElementById("calDay"), sel = calSel && days[calSel];
     if (!sel) { box.hidden = true; box.innerHTML = ""; return; }
     var dt = new Date(calSel + "T12:00:00");
@@ -2567,6 +3053,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     var cost = entry * qty;
     cash -= cost; persistCash();                        // buying spends cash
     flashSym = sym;
+    celebrate("buy");
     render();
     showToast("✓ Bought " + qty + " " + sym + " · −" + money(cost) + " cash");
     scrollFlashedIntoView();
@@ -2611,6 +3098,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     var proceeds = exit * qty;
     cash += proceeds; persistCash();                    // selling returns cash
     flashSym = sym;
+    celebrate("close", trades[trades.length - 1]);
     render();
     showToast("✓ Sold " + qty + " " + sym + " · +" + money(proceeds) + " cash");
     scrollFlashedIntoView();
@@ -2886,7 +3374,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
       qty: "", entry: "", exit: "", fees: 0, manualPnl: amount,
       strategy: "", notes: g("p-notes").trim()
     });
-    persist(); render();
+    persist(); celebrate("close", trades[trades.length - 1]); render();
     showToast("✓ Logged " + signed(amount) + " realized P&L");
     this.reset();
     try { if (window.__maybeAskReview) window.__maybeAskReview(); } catch (e) {}   // native-only rating ask
