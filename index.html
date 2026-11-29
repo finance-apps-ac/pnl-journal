@@ -2295,8 +2295,10 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   function renderYearFilter() {
     var sel = document.getElementById("yearFilter");
     var ys = years();
-    // Default to the most recent year on first load; keep the user's pick after that.
-    var cur = sel.value || (ys.length ? ys[0] : "all");
+    // First load opens on this calendar year (Anna Nov 29 2026: an added future year like 2027 must not take over);
+    // without trades this year, the latest year that is not in the future. The user's pick is kept after that.
+    var now = String(new Date().getFullYear()), past = ys.filter(function (y) { return y <= now; });
+    var cur = sel.value || (ys.indexOf(now) >= 0 ? now : past.length ? past[0] : ys.length ? ys[0] : "all");
     sel.innerHTML = '<option value="all">All years</option>' +
       ys.map(function (y) { return '<option value="' + y + '">' + y + '</option>'; }).join("");
     if (cur === "all" || ys.indexOf(cur) >= 0) sel.value = cur;
@@ -2390,7 +2392,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     var vals = agg.map(function (o) { return o.net; });
     var min = Math.min(0, Math.min.apply(null, vals));
     var max = Math.max(0, Math.max.apply(null, vals));
-    if (min === max) max = min + 1;
+    if (min === max) max = min + 300;   // an empty year: a clean $0 / $100 / $200 / $300 axis, not $0 $0 $1 $1
     var y = function (v) { return padT + (1 - (v - min) / (max - min)) * (H - padT - padB); };
     var bw = (W - padL - padR) / agg.length;
     var zeroY = y(0);
