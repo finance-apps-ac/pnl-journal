@@ -1541,6 +1541,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   // ---------- render ----------
   function render() {
     FX.before = Array.prototype.map.call(document.querySelectorAll("#tiles .value"), function (e) { return e.textContent; });
+    FX.beforeCal = { m: calMonth, v: Array.prototype.map.call(document.querySelectorAll("#calSum b"), function (e) { return e.textContent; }) };
     renderYearFilter();
     var yr = selectedYear();
     var allRows = closed();
@@ -1920,6 +1921,9 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     if (fxReduced()) return;
     var vals = document.querySelectorAll("#tiles .value"), before = FX.before || [];
     Array.prototype.forEach.call(vals, function (el, i) { var now = el.textContent; if (before[i] != null && before[i] !== now) fxCount(el, before[i], now); });
+    // the calendar's Month and Best totals roll to their new values too, when the trade landed in the month on screen
+    var bc = FX.beforeCal, cb = document.querySelectorAll("#calSum b");
+    if (bc && bc.m === calMonth && FX.day && FX.day.slice(0, 7) === calMonth) [0, 3].forEach(function (i) { if (cb[i] && bc.v[i] != null && bc.v[i] !== cb[i].textContent) fxCount(cb[i], bc.v[i], cb[i].textContent); });
     if (FX.day) { var c = document.querySelector('#calGrid .pc-c[data-day="' + FX.day + '"]'); if (c) { c.classList.remove("fx-fill"); void c.offsetWidth; c.classList.add("fx-fill"); } }
   }
 
