@@ -840,6 +840,9 @@
             '<button class="set-btn ghost" id="set-req-send">Send</button>' +
             '<div class="set-hint" id="set-req-done" style="display:none">Your mail app opened with your message. Tap Send there and it reaches us. Thank you!</div>' +
           '</div>' +
+          (window.__openStoreReview ? '<div class="set-sec" id="set-rate-sec"><div class="set-lbl">Rate the app</div>' +
+            '<div class="set-who">A short review helps other traders find P&amp;L.</div>' +
+            '<button class="set-btn ghost" id="set-rate" type="button" onclick="window.__openStoreReview()">Write a review</button></div>' : '') +
           '<div class="set-sec" id="set-sess-sec"><div class="set-lbl">Session</div><div class="set-stack">' +
             '<button class="set-btn ghost" id="set-logout">Log out</button>' +
             '<button class="set-btn danger" id="set-del">Delete account…</button>' +

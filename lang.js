@@ -4161,3 +4161,12 @@ if (window.I18N_DICT && window.I18N_DICT.de) window.I18N_DICT.de["Journal"] = "J
 if (window.I18N_DICT && window.I18N_DICT.ja) window.I18N_DICT.ja["Journal"] = "ジャーナル";
 if (window.I18N_DICT && window.I18N_DICT.ko) window.I18N_DICT.ko["Journal"] = "저널";
 if (window.I18N_DICT && window.I18N_DICT.fr) window.I18N_DICT.fr["Journal"] = "Journal";
+
+/* Settings "Rate the app" row (Nov 26 2026) */
+Object.assign(window.I18N_DICT.pt = window.I18N_DICT.pt || {}, {"Rate the app": "Avalie o app", "Write a review": "Escrever uma avaliação", "A short review helps other traders find P&L.": "Uma avaliação curta ajuda outros traders a encontrar o P&L."});
+Object.assign(window.I18N_DICT.ru = window.I18N_DICT.ru || {}, {"Rate the app": "Оцените приложение", "Write a review": "Написать отзыв", "A short review helps other traders find P&L.": "Короткий отзыв помогает другим трейдерам найти P&L."});
+Object.assign(window.I18N_DICT.es = window.I18N_DICT.es || {}, {"Rate the app": "Valora la app", "Write a review": "Escribir una reseña", "A short review helps other traders find P&L.": "Una reseña breve ayuda a otros traders a encontrar P&L."});
+Object.assign(window.I18N_DICT.de = window.I18N_DICT.de || {}, {"Rate the app": "App bewerten", "Write a review": "Bewertung schreiben", "A short review helps other traders find P&L.": "Eine kurze Bewertung hilft anderen Tradern, P&L zu finden."});
+Object.assign(window.I18N_DICT.ja = window.I18N_DICT.ja || {}, {"Rate the app": "アプリを評価", "Write a review": "レビューを書く", "A short review helps other traders find P&L.": "短いレビューが、他のトレーダーがP&Lを見つける助けになります。"});
+Object.assign(window.I18N_DICT.ko = window.I18N_DICT.ko || {}, {"Rate the app": "앱 평가하기", "Write a review": "리뷰 작성하기", "A short review helps other traders find P&L.": "짧은 리뷰가 다른 트레이더들이 P&L을 찾는 데 도움이 됩니다."});
+Object.assign(window.I18N_DICT.fr = window.I18N_DICT.fr || {}, {"Rate the app": "Notez l'app", "Write a review": "Écrire un avis", "A short review helps other traders find P&L.": "Un court avis aide d'autres traders à trouver P&L."});
