@@ -1446,24 +1446,26 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   var CASHKEY = "ledger.cash.v1";
   var cash = loadCash();
   var investedTotal = 0;   // holdings market value; set by renderHoldings, used by the account summary
-  function loadCash() { try { var v = parseFloat(localStorage.getItem(CASHKEY)); return isNaN(v) ? 0 : v; } catch (e) { return 0; } }
-  function persistCash() { try { localStorage.setItem(CASHKEY, JSON.stringify(cash)); } catch (e) {} }
+  function cents(x) { x = Number(x) || 0; return Math.round(x * 100) / 100; }   // money to the cent (no 4116.19999)
+  function cashText(c) { c = cents(c); return c ? (c % 1 ? c.toFixed(2) : String(c)) : ""; }
+  function loadCash() { try { var v = parseFloat(localStorage.getItem(CASHKEY)); return isNaN(v) ? 0 : cents(v); } catch (e) { return 0; } }
+  function persistCash() { cash = cents(cash); try { localStorage.setItem(CASHKEY, JSON.stringify(cash)); } catch (e) {} }
   function updateAccountSummary() {
     var inv = Number(investedTotal) || 0, c = Number(cash) || 0;
     var iv = document.getElementById("acctInvested"); if (iv) iv.textContent = money(inv);
-    var ci = document.getElementById("acctCash"); if (ci && document.activeElement !== ci) ci.value = cash ? cash : "";
+    var ci = document.getElementById("acctCash"); if (ci && document.activeElement !== ci) ci.value = cashText(cash);
     var tv = document.getElementById("acctTotal"); if (tv) tv.textContent = money(inv + c);
   }
   (function wireCash() {
     var ci = document.getElementById("acctCash");
     if (!ci) return;
-    ci.value = cash ? cash : "";
+    ci.value = cashText(cash);
     ci.addEventListener("input", function () {            // live total while typing (don't persist yet)
       var v = parseFloat(ci.value), c = isNaN(v) ? 0 : v;
       var tv = document.getElementById("acctTotal"); if (tv) tv.textContent = money((Number(investedTotal) || 0) + c);
     });
     ci.addEventListener("change", function () {           // commit on blur / Enter
-      var v = parseFloat(ci.value); cash = isNaN(v) ? 0 : v;
+      var v = parseFloat(ci.value); cash = isNaN(v) ? 0 : cents(v);
       persistCash(); updateAccountSummary();
     });
   })();
