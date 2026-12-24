@@ -42,7 +42,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
 <!-- Cross-device sync: login + cloud storage. Must load before the app script. -->
 <script>window.SYNC_CONFIG = { app: "pnl", name: "P&L", keys: ["ledger.trades.v1", "ledger.holdings.v1", "ledger.contrib.v1", "ledger.withdraw.v1", "ledger.years.v1", "ledger.cash.v1", "ledger.lots.v1", "ledger.imported.v1", "ledger.feedback.v1"] };</script>
 <script>window.DEMO_SEED = {"ledger.trades.v1": [{"id": "m1", "openDate": "2025-01-08", "closeDate": "2025-01-08", "symbol": "NVDA", "direction": "long", "qty": 20, "entry": "", "exit": "", "fees": 0, "manualPnl": 420, "saleValue": 10240, "notes": "Momentum breakout"}, {"id": "m2", "openDate": "2025-01-22", "closeDate": "2025-01-22", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "", "exit": "", "fees": 0, "manualPnl": -315, "saleValue": 9800, "notes": "Stopped out"}, {"id": "m3", "openDate": "2025-02-05", "closeDate": "2025-02-05", "symbol": "AMD", "direction": "long", "qty": 40, "entry": "", "exit": "", "fees": 0, "manualPnl": 260, "saleValue": 7120, "notes": "Gap fill"}, {"id": "m4", "openDate": "2025-02-19", "closeDate": "2025-02-19", "symbol": "TSLA", "direction": "long", "qty": 10, "entry": "", "exit": "", "fees": 0, "manualPnl": -280, "saleValue": 2050, "notes": "Stopped out"}, {"id": "m5", "openDate": "2025-03-06", "closeDate": "2025-03-06", "symbol": "META", "direction": "long", "qty": 12, "entry": "", "exit": "", "fees": 0, "manualPnl": 540, "saleValue": 6140, "notes": "Earnings run"}, {"id": "m6", "openDate": "2025-03-20", "closeDate": "2025-03-20", "symbol": "MSFT", "direction": "long", "qty": 25, "entry": "", "exit": "", "fees": 0, "manualPnl": 90, "saleValue": 10050, "notes": "Quick scalp"}, {"id": "m7", "openDate": "2025-04-09", "closeDate": "2025-04-09", "symbol": "AMZN", "direction": "long", "qty": 30, "entry": "", "exit": "", "fees": 0, "manualPnl": -505, "saleValue": 5670, "notes": "Stopped out"}, {"id": "m8", "openDate": "2025-04-23", "closeDate": "2025-04-23", "symbol": "GOOGL", "direction": "long", "qty": 22, "entry": "", "exit": "", "fees": 0, "manualPnl": 210, "saleValue": 3870, "notes": "Range play"}, {"id": "m9", "openDate": "2025-05-07", "closeDate": "2025-05-07", "symbol": "PLTR", "direction": "long", "qty": 300, "entry": "", "exit": "", "fees": 0, "manualPnl": -940, "saleValue": 7350, "notes": "Stopped out"}, {"id": "m10", "openDate": "2025-05-21", "closeDate": "2025-05-21", "symbol": "COIN", "direction": "long", "qty": 40, "entry": "", "exit": "", "fees": 0, "manualPnl": 1240, "saleValue": 9860, "notes": "News pop, scaled out"}, {"id": "m11", "openDate": "2025-06-04", "closeDate": "2025-06-04", "symbol": "SHOP", "direction": "long", "qty": 25, "entry": "", "exit": "", "fees": 0, "manualPnl": 310, "saleValue": 2680, "notes": "Bounce off support"}, {"id": "m12", "openDate": "2025-06-18", "closeDate": "2025-06-18", "symbol": "NFLX", "direction": "long", "qty": 10, "entry": "", "exit": "", "fees": 0, "manualPnl": -205, "saleValue": 6100, "notes": "Stopped out"}, {"id": "m13", "openDate": "2025-07-09", "closeDate": "2025-07-09", "symbol": "NVDA", "direction": "long", "qty": 25, "entry": "", "exit": "", "fees": 0, "manualPnl": 1450, "saleValue": 13100, "notes": "Earnings run-up, sold strength"}, {"id": "m14", "openDate": "2025-07-23", "closeDate": "2025-07-23", "symbol": "AMD", "direction": "long", "qty": 30, "entry": "", "exit": "", "fees": 0, "manualPnl": -415, "saleValue": 5340, "notes": "Stopped out"}, {"id": "m15", "openDate": "2025-08-06", "closeDate": "2025-08-06", "symbol": "AAPL", "direction": "long", "qty": 15, "entry": "", "exit": "", "fees": 0, "manualPnl": 130, "saleValue": 2940, "notes": "Quick scalp"}, {"id": "m16", "openDate": "2025-08-20", "closeDate": "2025-08-20", "symbol": "MSFT", "direction": "long", "qty": 15, "entry": "", "exit": "", "fees": 0, "manualPnl": 320, "saleValue": 6300, "notes": "Trend continuation"}, {"id": "m17", "openDate": "2025-09-10", "closeDate": "2025-09-10", "symbol": "TSLA", "direction": "long", "qty": 12, "entry": "", "exit": "", "fees": 0, "manualPnl": -765, "saleValue": 2760, "notes": "Stopped out"}, {"id": "m18", "openDate": "2025-09-24", "closeDate": "2025-09-24", "symbol": "META", "direction": "long", "qty": 8, "entry": "", "exit": "", "fees": 0, "manualPnl": 180, "saleValue": 4100, "notes": "Fade the gap"}, {"id": "m19", "openDate": "2025-10-08", "closeDate": "2025-10-08", "symbol": "AMZN", "direction": "long", "qty": 30, "entry": "", "exit": "", "fees": 0, "manualPnl": -605, "saleValue": 5820, "notes": "Stopped out"}, {"id": "m20", "openDate": "2025-10-22", "closeDate": "2025-10-22", "symbol": "NVDA", "direction": "long", "qty": 12, "entry": "", "exit": "", "fees": 0, "manualPnl": 760, "saleValue": 6300, "notes": "Held the trend"}, {"id": "h0", "openDate": "2025-10-31", "closeDate": "2025-11-03", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "221.00", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h1", "openDate": "2025-11-04", "closeDate": "2025-11-04", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "593.50", "fees": 0, "notes": "Failed breakout"}, {"id": "h2", "openDate": "2025-11-04", "closeDate": "2025-11-05", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "182.90", "fees": 0, "notes": "Breakout retest"}, {"id": "h3", "openDate": "2025-11-03", "closeDate": "2025-11-05", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "223.80", "fees": 0, "notes": "Stopped out"}, {"id": "h4", "openDate": "2025-11-04", "closeDate": "2025-11-06", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "505.80", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h5", "openDate": "2025-11-04", "closeDate": "2025-11-07", "symbol": "COIN", "direction": "long", "qty": 50, "entry": "318.70", "exit": "311.60", "fees": 0, "notes": "Failed breakout"}, {"id": "h6", "openDate": "2025-11-08", "closeDate": "2025-11-10", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "194.00", "fees": 0, "notes": "Breakout retest"}, {"id": "h7", "openDate": "2025-11-08", "closeDate": "2025-11-11", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "270.30", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h8", "openDate": "2025-11-12", "closeDate": "2025-11-12", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "407.20", "fees": 0, "notes": "Stopped out"}, {"id": "h9", "openDate": "2025-11-11", "closeDate": "2025-11-12", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "169.90", "fees": 0, "notes": "Failed breakout"}, {"id": "h10", "openDate": "2025-11-12", "closeDate": "2025-11-13", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "222.40", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h11", "openDate": "2025-11-12", "closeDate": "2025-11-14", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "602.50", "fees": 0, "notes": "Opening range break"}, {"id": "h12", "openDate": "2025-11-16", "closeDate": "2025-11-17", "symbol": "COIN", "direction": "long", "qty": 50, "entry": "318.70", "exit": "310.90", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h13", "openDate": "2025-11-16", "closeDate": "2025-11-18", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "236.00", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h14", "openDate": "2025-11-15", "closeDate": "2025-11-18", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "270.80", "fees": 0, "notes": "Opening range break"}, {"id": "h15", "openDate": "2025-11-16", "closeDate": "2025-11-19", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "664.10", "fees": 0, "notes": "Failed breakout"}, {"id": "h16", "openDate": "2025-11-20", "closeDate": "2025-11-20", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "186.70", "fees": 0, "notes": "Breakout retest"}, {"id": "h17", "openDate": "2025-11-20", "closeDate": "2025-11-21", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "282.20", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h18", "openDate": "2025-11-24", "closeDate": "2025-11-24", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "592.00", "fees": 0, "notes": "Stopped out"}, {"id": "h19", "openDate": "2025-11-24", "closeDate": "2025-11-25", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "179.10", "fees": 0, "notes": "Breakout retest"}, {"id": "h20", "openDate": "2025-11-24", "closeDate": "2025-11-26", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "504.90", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h21", "openDate": "2025-11-30", "closeDate": "2025-12-01", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "273.70", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h22", "openDate": "2025-11-30", "closeDate": "2025-12-02", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "407.50", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h23", "openDate": "2025-11-30", "closeDate": "2025-12-03", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "224.40", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h24", "openDate": "2025-12-03", "closeDate": "2025-12-03", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "504.80", "fees": 0, "notes": "Opening range break"}, {"id": "h25", "openDate": "2025-12-04", "closeDate": "2025-12-04", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "595.10", "fees": 0, "notes": "Failed breakout"}, {"id": "h26", "openDate": "2025-12-04", "closeDate": "2025-12-05", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "186.90", "fees": 0, "notes": "Breakout retest"}, {"id": "h27", "openDate": "2025-12-08", "closeDate": "2025-12-08", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "218.10", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h28", "openDate": "2025-12-08", "closeDate": "2025-12-09", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "674.40", "fees": 0, "notes": "Opening range break"}, {"id": "h29", "openDate": "2025-12-08", "closeDate": "2025-12-10", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "184.70", "fees": 0, "notes": "Breakout retest"}, {"id": "h30", "openDate": "2025-12-07", "closeDate": "2025-12-10", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "212.80", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h31", "openDate": "2025-12-08", "closeDate": "2025-12-11", "symbol": "AAPL", "direction": "long", "qty": 50, "entry": "268.40", "exit": "272.10", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h32", "openDate": "2025-12-12", "closeDate": "2025-12-12", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "423.80", "fees": 0, "notes": "Bull flag break"}, {"id": "h33", "openDate": "2025-12-12", "closeDate": "2025-12-15", "symbol": "PLTR", "direction": "long", "qty": 50, "entry": "172.50", "exit": "177.10", "fees": 0, "notes": "Breakout retest"}, {"id": "h34", "openDate": "2025-12-16", "closeDate": "2025-12-16", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "496.00", "fees": 0, "notes": "Failed breakout"}, {"id": "h35", "openDate": "2025-12-15", "closeDate": "2025-12-16", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "665.80", "fees": 0, "notes": "Cut it at -1R"}, {"id": "h36", "openDate": "2025-12-16", "closeDate": "2025-12-17", "symbol": "COIN", "direction": "long", "qty": 50, "entry": "318.70", "exit": "336.50", "fees": 0, "notes": "Bull flag break"}, {"id": "h37", "openDate": "2025-12-16", "closeDate": "2025-12-18", "symbol": "AMZN", "direction": "long", "qty": 50, "entry": "226.90", "exit": "229.70", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h38", "openDate": "2025-12-16", "closeDate": "2025-12-19", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "660.90", "fees": 0, "notes": "Failed breakout"}, {"id": "h39", "openDate": "2025-12-20", "closeDate": "2025-12-22", "symbol": "TSLA", "direction": "long", "qty": 50, "entry": "412.60", "exit": "420.10", "fees": 0, "notes": "Bull flag break"}, {"id": "h40", "openDate": "2025-12-20", "closeDate": "2025-12-23", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "218.00", "fees": 0, "notes": "Hit the 2R target"}, {"id": "h41", "openDate": "2025-12-24", "closeDate": "2025-12-24", "symbol": "META", "direction": "long", "qty": 50, "entry": "598.30", "exit": "600.20", "fees": 0, "notes": "Opening range break"}, {"id": "h42", "openDate": "2025-12-24", "closeDate": "2025-12-26", "symbol": "MSFT", "direction": "long", "qty": 50, "entry": "502.10", "exit": "506.30", "fees": 0, "notes": "VWAP reclaim"}, {"id": "h43", "openDate": "2025-12-28", "closeDate": "2025-12-29", "symbol": "SPY", "direction": "long", "qty": 50, "entry": "668.20", "exit": "670.80", "fees": 0, "notes": "Opening range break"}, {"id": "h44", "openDate": "2025-12-28", "closeDate": "2025-12-30", "symbol": "NVDA", "direction": "long", "qty": 50, "entry": "181.20", "exit": "188.10", "fees": 0, "notes": "Breakout retest"}, {"id": "h45", "openDate": "2025-12-27", "closeDate": "2025-12-30", "symbol": "AMD", "direction": "long", "qty": 50, "entry": "214.80", "exit": "212.80", "fees": 0, "notes": "Failed breakout"}], "ledger.holdings.v1": [{"id": "h1", "symbol": "NVDA", "shares": 30, "cost": 500, "value": 15600, "note": "Core position — riding the trend"}, {"id": "h2", "symbol": "AAPL", "shares": 60, "cost": 188, "value": 11700, "note": ""}, {"id": "h3", "symbol": "AMD", "shares": 45, "cost": 170, "value": 8100, "note": ""}, {"id": "h4", "symbol": "MSFT", "shares": 20, "cost": 405, "value": 8300, "note": ""}, {"id": "h5", "symbol": "PLTR", "shares": 200, "cost": 24, "value": 5200, "note": "Long-term hold"}], "ledger.contrib.v1": {"2025-01": 200, "2025-02": 350, "2025-03": 250, "2025-04": 500, "2025-05": 300, "2025-06": 400, "2025-07": 1500, "2025-08": 350, "2025-09": 450, "2025-10": 300, "2025-11": 250, "2025-12": 600}, "ledger.years.v1": []};</script>
-<script src="lang.js?v=14"></script>
+<script src="lang.js?v=15"></script>
 <script src="i18n.js?v=3"></script>
 <script src="supabase-sync.js?v=43"></script>
 <script src="native.js?v=3"></script>
@@ -258,11 +258,23 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
                  font-variant-numeric: tabular-nums; letter-spacing: -.5px; }
   .tile .sub { font-size: 11.5px; color: var(--ink-soft); margin-top: 3px; }
   /* Confirmation toast + row flash so logging a trade is visibly acknowledged */
-  #toast { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%) translateY(12px);
+  #toast { position: fixed; left: 50%; top: var(--vv-mid, 50%); width: max-content; transform: translate(-50%, calc(-50% + 10px));
     background: var(--surface); color: var(--ink); border: 1px solid var(--gain); font-weight: 600; font-size: 14px;
     padding: 12px 18px; border-radius: 999px; box-shadow: var(--shadow); opacity: 0; pointer-events: none;
     transition: opacity .22s ease, transform .22s ease; z-index: 2147483000; max-width: 88vw; text-align: center; }
-  #toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  #toast.show { opacity: 1; transform: translate(-50%, -50%); }
+  /* a trade was logged (Dec 23 2026): the notice sits in the center while the page moves to the holding / the trade behind it */
+  #logged { position: fixed; inset: 0; z-index: 2147483000; display: grid; place-items: center; padding: 24px; background: rgba(3,7,15,.55); animation: msFade .18s ease; transition: opacity .3s ease; }
+  #logged.out { opacity: 0; pointer-events: none; }
+  .lg-card { min-width: 230px; max-width: 320px; text-align: center; background: var(--surface); color: var(--ink); border: 1px solid var(--gain); border-radius: 20px; padding: 22px 28px 20px; box-shadow: 0 24px 60px -20px rgba(0,0,0,.6); animation: lgIn .3s cubic-bezier(.2,.9,.3,1) both; }
+  .lg-ok { width: 46px; height: 46px; margin: 0 auto 12px; border-radius: 50%; display: grid; place-items: center; color: var(--gain); background: color-mix(in srgb, var(--gain) 14%, transparent); border: 1.5px solid color-mix(in srgb, var(--gain) 70%, transparent); }
+  .lg-ok svg { width: 24px; height: 24px; } .lg-ok path { stroke-dasharray: 20; animation: lgTick .35s .14s ease-out both; }
+  .lg-t { font-size: 18px; font-weight: 700; line-height: 1.25; letter-spacing: -.2px; overflow-wrap: anywhere; }
+  .lg-v { margin-top: 8px; font: 800 32px/1.1 var(--font-mono); letter-spacing: -1px; font-variant-numeric: tabular-nums; }
+  .lg-v.up { color: var(--gain); } .lg-v.dn { color: var(--loss); }
+  .lg-s { margin-top: 7px; font-size: 13.5px; color: var(--ink-soft); font-variant-numeric: tabular-nums; }
+  @keyframes lgIn { from { opacity: 0; transform: translateY(8px) scale(.95); } } @keyframes lgTick { from { stroke-dashoffset: 20; } to { stroke-dashoffset: 0; } }
+  @media (prefers-reduced-motion: reduce) { #logged, .lg-card, .lg-ok path { animation: none; } }
   @keyframes flashRow { 0%,70% { background: var(--gain-soft); } 100% { background: transparent; } }
   tr.flash-new > td { animation: flashRow 1.8s ease; }
   .pos { color: var(--gain-num, var(--gain)); } .neg { color: var(--loss); }
@@ -316,12 +328,6 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   /* little moments of satisfaction (Nov 29 2026): the day you just logged fills in, a closed winner glows once */
   @keyframes fxFill { 0% { background: var(--surface-2); transform: scale(.9); } 55% { transform: scale(1.06); } 100% { transform: none; } }
   @keyframes fxGlow { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--gain) 55%, transparent); } 100% { box-shadow: 0 0 0 12px transparent; } }
-  #fx-pop { position: fixed; left: 50%; top: calc(14px + env(safe-area-inset-top, 0px)); transform: translateX(-50%); z-index: 2147483000; pointer-events: none;
-    font: 800 34px/1 var(--font-mono); letter-spacing: -1px; padding: 12px 20px; border-radius: 16px; background: var(--surface); border: 1px solid var(--border);
-    box-shadow: 0 18px 40px -14px rgba(0,0,0,.55); animation: fxIn .35s cubic-bezier(.2,1.4,.4,1) both; transition: opacity .4s, transform .4s; font-variant-numeric: tabular-nums; }
-  #fx-pop.up { color: var(--gain); } #fx-pop.dn { color: var(--loss); }
-  #fx-pop.out { opacity: 0; transform: translate(-50%, -12px); }
-  @keyframes fxIn { from { opacity: 0; transform: translate(-50%, -14px) scale(.9); } }
   .pc-c.fx-fill { animation: fxFill .7s cubic-bezier(.2,.8,.2,1) both; }
   .pc-c.fx-fill.up { animation: fxFill .7s cubic-bezier(.2,.8,.2,1) both, fxGlow .9s .45s ease-out both; }
   .tile .value.fx-tick { transition: transform .25s; transform: scale(1.04); }
@@ -536,6 +542,9 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   .lot-row { display: flex; align-items: center; gap: 10px; padding: 10px 12px; cursor: pointer;
              font-family: var(--font-mono); font-variant-numeric: tabular-nums; font-size: 12.5px;
              color: var(--ink); border-top: 1px solid var(--border); text-transform: none; letter-spacing: 0; }
+  #s-basis-field #s-entry-field { margin-top: 10px; max-width: 220px; }
+  .lot-cap { margin-top: 8px; font-size: 12.5px; color: var(--ink-soft); }
+  .lot-more { display: block; width: 100%; padding: 10px 12px; border: 0; border-top: 1px solid var(--border); background: none; color: var(--accent); font-family: inherit; font-size: 12.5px; font-weight: 600; line-height: 1.2; cursor: pointer; }
   .lot-row:first-child { border-top: 0; }
   .lot-row:hover { background: var(--surface-2); }
   .lot-row input { accent-color: var(--accent); width: 16px; height: 16px; margin: 0; flex: none; }
@@ -893,10 +902,11 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
             <button type="button" class="bm-btn" data-m="fifo" role="radio" aria-checked="false">FIFO</button>
             <button type="button" class="bm-btn" data-m="specific" role="radio" aria-checked="false">Choose lots</button>
           </div>
+          <div class="lot-cap" id="s-lots-cap" hidden>Or pick from your recent buys</div>
           <div class="lot-list" id="s-lots" hidden></div>
           <p class="basis-note" id="s-basis-note"></p>
         </div>
-        <div class="field"><label for="s-entry">Buy price <span style="text-transform:none;color:var(--ink-faint)">($/sh)</span></label><input type="number" id="s-entry" step="any" min="0" placeholder="cost basis" required></div>
+        <div class="field" id="s-entry-field"><label for="s-entry">Buy price <span style="text-transform:none;color:var(--ink-faint)">($/sh)</span></label><input type="number" id="s-entry" step="any" min="0" placeholder="cost basis" required></div>
         <div class="field wide"><label for="s-strategy">Strategy / setup</label><input type="text" id="s-strategy" placeholder="Momentum breakout"></div>
         <div class="field wide"><label for="s-notes">Notes</label><input type="text" id="s-notes" placeholder="Hit target, trimmed"></div>
         <div class="form-actions">
@@ -1881,7 +1891,6 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     FX.armed = true; FX.day = t && t.closeDate ? String(t.closeDate).slice(0, 10) : null;
     try { FX.dlBefore = dlState(t && t.id); } catch (e) {}
     var pv = kind === "close" && t ? (compute(t).pnl || 0) : null, win = pv > 0;
-    if (pv != null && !fxReduced()) setTimeout(function () { fxPop(pv); }, 120);
     try { var Hp = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.Haptics;
       if (Hp) { if (win) Hp.notification({ type: "SUCCESS" }); else Hp.impact({ style: "LIGHT" }); } } catch (e) {}
   }
@@ -1896,15 +1905,50 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     (function step(ts) { if (t0 === null) t0 = ts; var k = Math.min(1, (ts - t0) / D), e = 1 - Math.pow(1 - k, 3);
       el.textContent = k < 1 ? fxFmt(b, a.v + (b.v - a.v) * e) : to; if (k < 1) requestAnimationFrame(step); else setTimeout(function () { el.classList.remove("fx-tick"); }, 120); })(performance.now());
   }
-  // the trade you just closed: its P&L runs up from $0 in a big number at the top of the screen, then fades away
-  function fxPop(v) {
-    var el = document.getElementById("fx-pop"); if (el) el.remove();
-    el = document.createElement("div"); el.id = "fx-pop"; el.setAttribute("translate", "no"); el.setAttribute("aria-hidden", "true"); el.className = v >= 0 ? "up" : "dn";
+  // ---------- the "logged" notice (Dec 23 2026) ----------
+  // A buy or sell is confirmed in the center of the screen. Behind it the page moves to the holding, or to the trade in
+  // All trades when the position is closed, and that row lights up as the notice leaves. A tap closes the notice early.
+  function logNotice(o) {   // o: { title, pnl (number or null), sub, row: function returning the <tr>, fallback: element }
+    var old = document.getElementById("logged"); if (old) old.remove();
+    try { if (document.activeElement && document.activeElement.blur) document.activeElement.blur(); } catch (e) {}   // the keyboard steps aside
+    var stay = FX.limit; FX.limit = false;   // the loss-limit card just moved the page to itself: leave the page there
+    var el = document.createElement("div"); el.id = "logged"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite"); el.setAttribute("translate", "no");
+    el.innerHTML = '<div class="lg-card"><div class="lg-ok"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 12.5l4.3 4.3 8.7-9.3"/></svg></div>' +
+      '<div class="lg-t"></div>' + (o.pnl == null ? '' : '<div class="lg-v ' + (o.pnl >= 0 ? "up" : "dn") + '"></div>') + (o.sub ? '<div class="lg-s"></div>' : '') + '</div>';
+    el.querySelector(".lg-t").textContent = o.title; if (o.sub) el.querySelector(".lg-s").textContent = o.sub;
     document.body.appendChild(el);
-    var x = { plus: true, cur: "$", dec: Math.abs(v) < 100 && Math.round(v) !== v ? 2 : 0, suf: "" }, t0 = null, D = 800;
-    (function step(ts) { if (t0 === null) t0 = ts; var k = Math.min(1, (ts - t0) / D), e = 1 - Math.pow(1 - k, 3);
-      el.textContent = fxFmt(x, v * e) || "$0"; if (k < 1) requestAnimationFrame(step); else setTimeout(function () { el.classList.add("out"); setTimeout(function () { el.remove(); }, 450); }, 900); })(performance.now());
+    if (o.pnl != null) {
+      var v = o.pnl, ve = el.querySelector(".lg-v"), x = { plus: true, cur: "$", dec: Math.abs(v) < 100 && Math.round(v) !== v ? 2 : 0, suf: "" }, t0 = null;
+      if (fxReduced()) ve.textContent = fxFmt(x, v);
+      else (function step(ts) { if (t0 === null) t0 = ts; var k = Math.max(0, Math.min(1, (ts - t0) / 700)), e = 1 - Math.pow(1 - k, 3); ve.textContent = fxFmt(x, k < 1 ? v * e : v); if (k < 1) requestAnimationFrame(step); })(performance.now());
+    }
+    function go(smooth) {
+      if (stay) return; var t = o.row() || o.fallback; if (!t) return;
+      var r = t.getBoundingClientRect(), vh = window.innerHeight, y = window.pageYOffset + (t === o.fallback ? r.top - 70 : r.top - (vh - r.height) / 2);
+      if (Math.abs(y - window.pageYOffset) < 4) return;
+      try { window.scrollTo({ top: Math.max(0, y), behavior: smooth && !fxReduced() ? "smooth" : "auto" }); } catch (e) { window.scrollTo(0, Math.max(0, y)); }
+    }
+    setTimeout(function () { go(true); }, 260);
+    var ended = false;
+    function end() {
+      if (ended) return; ended = true; el.classList.add("out"); setTimeout(function () { el.remove(); }, 320);
+      if (stay) { var dc = document.getElementById("dlCard"); if (dc) { dc.classList.remove("pulse"); void dc.offsetWidth; dc.classList.add("pulse"); } return; }
+      var t = o.row(), r = t && t.getBoundingClientRect();
+      if (r && (r.top < 60 || r.bottom > window.innerHeight - 20)) go(false);   // e.g. the closing keyboard cut the glide short
+      if (t) { t.classList.remove("flash-new"); void t.offsetWidth; t.classList.add("flash-new"); }
+    }
+    el.addEventListener("click", end);
+    setTimeout(end, 2000);
   }
+  function rowOfHolding(id) { var b = document.querySelector('#holdingsBody [data-pid="' + id + '"]'); return b && b.closest("tr"); }
+  function rowOfTrade(id) { var b = document.querySelector('#tradesBody [data-tkr="' + id + '"]'); return b && b.closest("tr"); }
+  function showTradeRow(id) {   // make sure the new trade is on screen: an older date can sit past the first 10, or outside the 1W/1M tab
+    if (!rowOfTrade(id) && !tradeExpanded) { tradeExpanded = true; renderTrades(); }
+    if (!rowOfTrade(id) && tradeTF !== "all") { tradeTF = "all"; renderTrades(); }
+  }
+  // things that wait for the notice to leave (a milestone card, the store's rating sheet)
+  function afterNotice(fn, gap) { (function w() { if (document.getElementById("logged")) return setTimeout(w, 200); setTimeout(fn, gap || 0); })(); }
+  function askReviewSoon() { setTimeout(function () { afterNotice(function () { try { if (window.__maybeAskReview) window.__maybeAskReview(); } catch (e) {} }, 1500); }, 50); }   // native-only rating ask
   // opening the app: the stat tiles run up from zero to your numbers, once per launch
   function fxOpen() {
     if (FX.opened) return; var vals = document.querySelectorAll("#tiles .value"); if (!vals.length) return; FX.opened = true;
@@ -1915,11 +1959,11 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     if (!FX.opened) setTimeout(fxOpen, 80);
     if (!FX.armed) return; FX.armed = false;
     var dl = "off"; try { dl = dlState(); } catch (e) {}
-    if ((dl === "warn" || dl === "hit") && dl !== FX.dlBefore) {   // just crossed 80% or 100% of today's loss limit: one firm buzz, the card pulses
+    if ((dl === "warn" || dl === "hit") && dl !== FX.dlBefore) { FX.limit = true;   // just crossed 80% or 100% of today's loss limit: one firm buzz, the card pulses
       try { var Hw = window.Capacitor && Capacitor.isNativePlatform && Capacitor.isNativePlatform() && Capacitor.Plugins && Capacitor.Plugins.Haptics; if (Hw) Hw.notification({ type: dl === "hit" ? "ERROR" : "WARNING" }); } catch (e) {}
       var dc = document.getElementById("dlCard"); if (dc) { dc.classList.remove("pulse"); void dc.offsetWidth; dc.classList.add("pulse"); if (dc.getBoundingClientRect().top < 0 || dc.getBoundingClientRect().top > innerHeight) dc.scrollIntoView({ behavior: "smooth", block: "center" }); }
     }
-    if (dl !== "hit") setTimeout(function () { try { msCheck(); } catch (e) {} }, fxReduced() ? 200 : 900);   // after the count-up has been seen; never on a limit-hit moment
+    if (dl !== "hit") setTimeout(function () { afterNotice(function () { try { msCheck(); } catch (e) {} }, 1100); }, 900);   // after the count-up has been seen; never on a limit-hit moment
     if (fxReduced()) return;
     var vals = document.querySelectorAll("#tiles .value"), before = FX.before || [];
     Array.prototype.forEach.call(vals, function (el, i) { var now = el.textContent; if (before[i] != null && before[i] !== now) fxCount(el, before[i], now); });
@@ -2789,7 +2833,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
         ? "Pick a position you already hold — the purchase details fill in automatically."
         : "We don't have a cost basis for this position — enter your buy price so the P&L is right.";
     }
-    sellPicked = []; entryTouched = false;   // a new position starts fresh
+    sellPicked = []; entryTouched = false; lotsAll = false;   // a new position starts fresh
     renderLotPicker(); updateSellBasis();
   }
 
@@ -2797,7 +2841,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   // Average (default — the position's blended cost, same as before) · FIFO (oldest lots first) ·
   // Choose lots (tick the exact shares you're selling, e.g. today's day-trade block). The Buy price
   // field auto-fills from the chosen method; typing over it is still allowed (entryTouched).
-  var sellMethod = "avg", sellPicked = [], entryTouched = false;
+  var sellMethod = "avg", sellPicked = [], entryTouched = false, lotsAll = false, LOTS_RECENT = 5;
   function selHolding() { return holdings.filter(function (z) { return z.id === ddInput.value; })[0]; }
   function r4(n) { return Math.round(Number(n) * 1e4) / 1e4; }
   function fmtPx(n) { return "$" + Number(n).toLocaleString("en-US", { minimumFractionDigits: 2, maximumFractionDigits: 4 }); }   // $13.70, $13.7489
@@ -2811,28 +2855,41 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     var raw = document.getElementById("s-qty").value;
     var avail = Number(h.shares) || 0;
     if (raw !== "") return Math.min(parseFloat(raw) || 0, avail);
-    if (sellMethod === "specific") {
+    if (sellMethod === "specific" && sellPicked.length) {
       var ids = pickedInOrder(h.symbol);
       return lotRound(lotsOf(h.symbol).filter(function (l) { return ids.indexOf(l.id) >= 0; })
         .reduce(function (s, l) { return s + Number(l.remaining); }, 0));
     }
     return avail;
   }
+  // Choose lots without a tick: a typed buy price is enough. The shares then come off the lots priced closest to it.
+  function ownPrice() { var v = parseFloat(document.getElementById("s-entry").value); return sellMethod === "specific" && !sellPicked.length && entryTouched && v >= 0 ? v : null; }
+  function lotsNear(sym, px) {
+    var d = function (l) { return l.price === "" || l.price == null || isNaN(Number(l.price)) ? Infinity : Math.abs(Number(l.price) - px); };
+    return lotsShown(sym).map(function (l, i) { return { id: l.id, d: d(l), i: i }; })
+      .sort(function (a, b) { return a.d === b.d ? a.i - b.i : (a.d < b.d ? -1 : 1); }).map(function (x) { return x.id; });
+  }
   function renderLotPicker() {
-    var box = document.getElementById("s-lots"), h = selHolding();
+    var box = document.getElementById("s-lots"), h = selHolding(), cap = document.getElementById("s-lots-cap"), pf = document.getElementById("s-entry-field"), bf = document.getElementById("s-basis-field");
+    if (sellMethod === "specific") { if (pf.parentNode !== bf) bf.insertBefore(pf, cap); }   // Choose lots: price box, then the recent buys
+    else if (pf.parentNode === bf) bf.parentNode.insertBefore(pf, bf.nextSibling);
+    cap.hidden = !h || sellMethod !== "specific";
     if (!h || sellMethod !== "specific") { box.hidden = true; box.innerHTML = ""; return; }
     reconcileLots(h.symbol);
     var open = lotsShown(h.symbol);
     sellPicked = sellPicked.filter(function (id) { return open.some(function (l) { return l.id === id; }); });
-    box.innerHTML = open.length ? open.map(function (l) {
+    var list = lotsAll ? open : open.filter(function (l, i) { return i < LOTS_RECENT || sellPicked.indexOf(l.id) >= 0; });
+    box.innerHTML = open.length ? list.map(function (l) {
       var price = (l.price === "" || l.price == null || isNaN(Number(l.price))) ? "no price" : fmtPx(l.price);
       var when = l.date ? prettyDate(l.date) : "before lot tracking";
       return '<label class="lot-row"><input type="checkbox" data-lot="' + esc(l.id) + '"' +
         (sellPicked.indexOf(l.id) >= 0 ? " checked" : "") + '>' +
         '<span>' + r4(l.remaining) + ' sh @ ' + price + '</span>' +
         '<span class="lot-when">' + esc(when) + (l.adj ? " · adjustment" : "") + '</span></label>';
-    }).join("") : '<div class="lot-row">No lots recorded for this position.</div>';
+    }).join("") + (open.length > LOTS_RECENT ? '<button type="button" class="lot-more">' + (lotsAll ? "Show less" : "Show all (" + open.length + ")") + '</button>' : "")
+      : '<div class="lot-row">No lots recorded for this position.</div>';
     box.hidden = false;
+    var mb = box.querySelector(".lot-more"); if (mb) mb.addEventListener("click", function () { lotsAll = !lotsAll; renderLotPicker(); });
     Array.prototype.forEach.call(box.querySelectorAll("[data-lot]"), function (cb) {
       cb.addEventListener("change", function () {
         var id = cb.getAttribute("data-lot");
@@ -2849,8 +2906,16 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     var h = selHolding();
     note.classList.remove("warn");
     if (!h) { note.textContent = ""; return null; }
+    var own = ownPrice();
+    if (own != null) {
+      reconcileLots(h.symbol);
+      var oq = sellQty(h), op = planSale(h.symbol, oq, "specific", lotsNear(h.symbol, own)); op.qty = oq;
+      note.textContent = F("Using your own buy price, {0}. The shares come off your closest lots: {1}.", fmtPx(own),
+        op.take.map(function (t) { return r4(t.qty) + " @ " + (t.price === "" || t.price == null ? T("no price") : fmtPx(t.price)); }).join(" + "));
+      return op;
+    }
     if (sellMethod === "specific" && !sellPicked.length) {
-      note.textContent = "Tick the lot(s) you're selling."; note.classList.add("warn");
+      note.textContent = "Type your buy price, or pick from your recent buys."; note.classList.add("warn");
       if (!entryTouched) eEl.value = "";
       return null;
     }
@@ -3021,6 +3086,7 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
   function showToast(msg) {
     var el = document.getElementById("toast");
     if (!el) { el = document.createElement("div"); el.id = "toast"; el.setAttribute("role", "status"); el.setAttribute("aria-live", "polite"); document.body.appendChild(el); }
+    var vv = window.visualViewport; el.style.setProperty("--vv-mid", vv ? Math.round(vv.offsetTop + vv.height / 2) + "px" : "50%");   // the middle of what is visible above the keyboard
     el.textContent = msg; el.classList.add("show");
     if (_toastT) clearTimeout(_toastT);
     _toastT = setTimeout(function () { el.classList.remove("show"); }, 2600);
@@ -3060,13 +3126,12 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     if (window.nativeTap) window.nativeTap("MEDIUM");   // buy logged — success haptic
     var cost = entry * qty;
     cash -= cost; persistCash();                        // buying spends cash
-    flashSym = sym;
     celebrate("buy");
     render();
-    showToast("✓ Bought " + qty + " " + sym + " · −" + money(cost) + " cash");
-    scrollFlashedIntoView();
+    logNotice({ title: F("Bought {0}", r4(qty) + " " + sym), pnl: null, sub: F("Cash: {0}", "\u2212" + money(cost)),
+      row: function () { return h && rowOfHolding(h.id); }, fallback: document.getElementById("holdingsTable").closest(".card") });
     this.reset();
-    try { if (window.__maybeAskReview) window.__maybeAskReview(); } catch (e) {}   // native-only rating ask
+    askReviewSoon();
   });
 
   // SELL → all trades. Closes shares of the chosen holding, records realized P&L, subtracts
@@ -3082,13 +3147,14 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     if (closeDate > toISO(new Date())) { showToast("That sell date is in the future — pick today or earlier"); return; }
     var sym = String(h.symbol || "").trim().toUpperCase();
     var method = sellMethod;
-    if (method === "specific" && !sellPicked.length) { updateSellBasis(); showToast("Tick the lot(s) you're selling"); return; }
+    var own = ownPrice();
+    if (method === "specific" && !sellPicked.length && own == null) { updateSellBasis(); showToast(T("Type your buy price, or pick from your recent buys.")); return; }
     var rawQty = parseFloat(g("s-qty")), held = Number(h.shares) || 0;
     if (rawQty > held + LOT_EPS) { showToast("You hold only " + r4(held) + " " + sym + " — enter " + r4(held) + " or fewer"); return; }
     var qty = sellQty(h);                                            // capped at shares held
     if (!(qty > 0)) return;
     // Which shares are being sold, per the chosen method (the same plan the form previewed).
-    var plan = planSale(sym, qty, method, pickedInOrder(sym));
+    var plan = planSale(sym, qty, method, own != null ? lotsNear(sym, own) : pickedInOrder(sym));
     if (plan.short > LOT_EPS) { updateSellBasis(); showToast("The ticked lots don't cover " + r4(qty) + " shares"); return; }
     // Buy price: taken from the (auto-filled, editable, required) field so the P&L always
     // has a real cost basis — a blank cost would book the whole sale value as profit.
@@ -3105,14 +3171,15 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
     if (window.nativeTap) window.nativeTap("MEDIUM");   // sell logged — success haptic
     var proceeds = exit * qty;
     cash += proceeds; persistCash();                    // selling returns cash
-    flashSym = sym;
-    celebrate("close", trades[trades.length - 1]);
+    var sold = trades[trades.length - 1], left = holdings.some(function (z) { return z.id === h.id; });   // still holding some? go there; closed? go to All trades
+    celebrate("close", sold);
     render();
-    showToast("✓ Sold " + qty + " " + sym + " · +" + money(proceeds) + " cash");
-    scrollFlashedIntoView();
+    if (!left) showTradeRow(sold.id);
+    logNotice({ title: F("Sold {0}", r4(qty) + " " + sym), pnl: compute(sold).pnl || 0, sub: F("Cash: {0}", "+" + money(proceeds)),
+      row: function () { return left ? rowOfHolding(h.id) : rowOfTrade(sold.id); }, fallback: document.getElementById(left ? "holdingsTable" : "tradesTable").closest(".card") });
     this.reset();
     populateSellHoldings();
-    try { if (window.__maybeAskReview) window.__maybeAskReview(); } catch (e) {}   // native-only rating ask
+    askReviewSoon();
   });
 
   // ---------- trade tags (Nov 2026): setup, mistakes and a planned stop (R-multiples) on every closed trade ----------
@@ -3382,10 +3449,11 @@ document.addEventListener("gesturechange", function (e) { e.preventDefault(); },
       qty: "", entry: "", exit: "", fees: 0, manualPnl: amount,
       strategy: "", notes: g("p-notes").trim()
     });
-    persist(); celebrate("close", trades[trades.length - 1]); render();
-    showToast("✓ Logged " + signed(amount) + " realized P&L");
+    var past = trades[trades.length - 1];
+    persist(); celebrate("close", past); render(); showTradeRow(past.id);
+    logNotice({ title: T("Trade logged"), pnl: amount, sub: "", row: function () { return rowOfTrade(past.id); }, fallback: document.getElementById("tradesTable").closest(".card") });
     this.reset();
-    try { if (window.__maybeAskReview) window.__maybeAskReview(); } catch (e) {}   // native-only rating ask
+    askReviewSoon();
   });
 
   // ---------- add holding ----------
