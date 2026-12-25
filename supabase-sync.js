@@ -164,6 +164,8 @@
     // Also re-sync when returning from bfcache or focus
     window.addEventListener("pageshow", function (e) { if (e.persisted && ready) syncFromCloud(); });
     window.addEventListener("focus",    function () { if (ready) syncFromCloud(); });
+    // Two tabs share one storage: when the other tab saves, redraw here, so an old screen can't save over it.
+    window.addEventListener("storage", function (e) { if (ready && (e.key === null || KEYS.indexOf(e.key) >= 0)) rerender(); });
     // Safety net: while the page is open, flush any lingering unsaved edit every few seconds.
     setInterval(function () {
       if (ready && currentUser && document.visibilityState === "visible" && hasUnpushed()) push();
@@ -228,9 +230,11 @@
   }
 
   // pull() → { data, updated_at } or null
+  // null = this account really has no row yet. A FAILED read must never look like that: it made a phone waking up on a
+  // weak connection send its old copy over newer data (Dec 24 2026). So an error is thrown, nothing is sent, and we retry.
   function pull() {
     return sb.from("user_data").select("data,updated_at").eq("app", cfg.app).maybeSingle()
-      .then(function (res) { return res.data || null; });
+      .then(function (res) { if (!res || res.error) throw (res && res.error) || new Error("no answer"); return res.data || null; });
   }
   // Build the blob to push: OUR value for every key we changed (the dirty set), and the CURRENT
   // cloud's value for every key we didn't. This is the two-session clobber fix — we never ship a
@@ -460,6 +464,11 @@
       setOwner(user.id);
       return reconcile(row).then(function () { finish(row); });
     }).catch(function (e) {
+      // A device that has never read the cloud has nothing to show yet: keep the loading screen and try again,
+      // so a first entry made on an empty screen can't replace the real data.
+      if (!getSeen()) { setTimeout(function () { if (currentUser) proceedLogin(user); }, 3000); return; }
+      subscribeRealtime();
+      setTimeout(syncFromCloud, 2500);
       ready = true; hideOverlay(); showBadge(user.email);
       dbgShow("login pull FAILED: " + (e && e.message));
     });
